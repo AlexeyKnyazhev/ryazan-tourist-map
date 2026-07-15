@@ -1,0 +1,3194 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_dbde23dcd7ebcb6465db0748cfcb6126 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.5/d3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-ant-path@1.1.2/dist/leaflet-ant-path.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.fullscreen@3.0.0/Control.FullScreen.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/ardhi/Leaflet.MousePosition/src/L.Control.MousePosition.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ardhi/Leaflet.MousePosition/src/L.Control.MousePosition.min.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_dbde23dcd7ebcb6465db0748cfcb6126" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_dbde23dcd7ebcb6465db0748cfcb6126 = L.map(
+                "map_dbde23dcd7ebcb6465db0748cfcb6126",
+                {
+                    center: [54.6265, 39.735],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fbcb90754f8a873f024d3d741bac64d3 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_fbcb90754f8a873f024d3d741bac64d3.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+            tile_layer_fbcb90754f8a873f024d3d741bac64d3.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+            var marker_cluster_011cc0885ae7745fe95a99fcb95bd32b = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_7e8e892ae0386cb09f614ba9664bb387 = L.marker(
+                [54.6295, 39.7355],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_dcfaa0679f5ebf1470d05ac2f2b3381a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6b3ba6b0ae3e65e92c2304bc72d71af3 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_daa822cd4adb6abe2c27a2730163a5e7 = $(`<div id="html_daa822cd4adb6abe2c27a2730163a5e7" style="width: 100.0%; height: 100.0%;"><b>Рязанский кремль</b><br>Древнейшая часть города, ансамбль соборов и построек XI–XIX вв.</div>`)[0];
+                popup_6b3ba6b0ae3e65e92c2304bc72d71af3.setContent(html_daa822cd4adb6abe2c27a2730163a5e7);
+            
+        
+
+        marker_7e8e892ae0386cb09f614ba9664bb387.bindPopup(popup_6b3ba6b0ae3e65e92c2304bc72d71af3)
+        ;
+
+        
+    
+    
+            marker_7e8e892ae0386cb09f614ba9664bb387.bindTooltip(
+                `<div>
+                     Рязанский кремль
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7e8e892ae0386cb09f614ba9664bb387.setIcon(icon_dcfaa0679f5ebf1470d05ac2f2b3381a);
+            
+    
+            var marker_98eaaa4e56ea266ca32e4b70f97b6990 = L.marker(
+                [54.6299, 39.736],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_d6ee35d8bad25268e0ed9006c8c9c9a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_92ec4a5188539ffca92847fdb107cec9 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_7d2034b2f562ad73e16cf33b7caadea1 = $(`<div id="html_7d2034b2f562ad73e16cf33b7caadea1" style="width: 100.0%; height: 100.0%;"><b>Успенский собор</b><br>Главный собор Рязанского кремля, памятник архитектуры XVII века</div>`)[0];
+                popup_92ec4a5188539ffca92847fdb107cec9.setContent(html_7d2034b2f562ad73e16cf33b7caadea1);
+            
+        
+
+        marker_98eaaa4e56ea266ca32e4b70f97b6990.bindPopup(popup_92ec4a5188539ffca92847fdb107cec9)
+        ;
+
+        
+    
+    
+            marker_98eaaa4e56ea266ca32e4b70f97b6990.bindTooltip(
+                `<div>
+                     Успенский собор
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_98eaaa4e56ea266ca32e4b70f97b6990.setIcon(icon_d6ee35d8bad25268e0ed9006c8c9c9a5);
+            
+    
+            var marker_a926dfafdb21819e531e363c35a19026 = L.marker(
+                [54.6291, 39.7346],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_7f11f9dc6f6eba8838df7d41dd37dadf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b94e7f50eeaa5496ac7251cd6ec9c70a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_2883df542f0ab804419c73df825e5f4e = $(`<div id="html_2883df542f0ab804419c73df825e5f4e" style="width: 100.0%; height: 100.0%;"><b>Христорождественский собор</b><br>Один из старейших храмов кремля, усыпальница рязанских князей</div>`)[0];
+                popup_b94e7f50eeaa5496ac7251cd6ec9c70a.setContent(html_2883df542f0ab804419c73df825e5f4e);
+            
+        
+
+        marker_a926dfafdb21819e531e363c35a19026.bindPopup(popup_b94e7f50eeaa5496ac7251cd6ec9c70a)
+        ;
+
+        
+    
+    
+            marker_a926dfafdb21819e531e363c35a19026.bindTooltip(
+                `<div>
+                     Христорождественский собор
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a926dfafdb21819e531e363c35a19026.setIcon(icon_7f11f9dc6f6eba8838df7d41dd37dadf);
+            
+    
+            var marker_e583b2b7346c459f9abf395ed09e7594 = L.marker(
+                [54.6297, 39.7357],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_f4bc53d690d65b47eb93322e782f2cef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_38c5eff1bba597a3a11e0f8cc13197b4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b30e27159bf0b1752a19397bb2202bb9 = $(`<div id="html_b30e27159bf0b1752a19397bb2202bb9" style="width: 100.0%; height: 100.0%;"><b>Соборная колокольня</b><br>Самая высокая постройка кремля (83 м), символ Рязани</div>`)[0];
+                popup_38c5eff1bba597a3a11e0f8cc13197b4.setContent(html_b30e27159bf0b1752a19397bb2202bb9);
+            
+        
+
+        marker_e583b2b7346c459f9abf395ed09e7594.bindPopup(popup_38c5eff1bba597a3a11e0f8cc13197b4)
+        ;
+
+        
+    
+    
+            marker_e583b2b7346c459f9abf395ed09e7594.bindTooltip(
+                `<div>
+                     Соборная колокольня
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e583b2b7346c459f9abf395ed09e7594.setIcon(icon_f4bc53d690d65b47eb93322e782f2cef);
+            
+    
+            var marker_f84cea4e9a4c3c23bf2a989c7e68b013 = L.marker(
+                [54.6293, 39.7352],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_bdb047011beb5211a4c82c29060eb54a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f3a381902e9037b9442463b9255bffdf = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_3af003ae9d3e7f61fc2f70fc0e9a74e3 = $(`<div id="html_3af003ae9d3e7f61fc2f70fc0e9a74e3" style="width: 100.0%; height: 100.0%;"><b>Дворец князя Олега</b><br>Главное здание кремлёвского ансамбля, ныне музей-заповедник</div>`)[0];
+                popup_f3a381902e9037b9442463b9255bffdf.setContent(html_3af003ae9d3e7f61fc2f70fc0e9a74e3);
+            
+        
+
+        marker_f84cea4e9a4c3c23bf2a989c7e68b013.bindPopup(popup_f3a381902e9037b9442463b9255bffdf)
+        ;
+
+        
+    
+    
+            marker_f84cea4e9a4c3c23bf2a989c7e68b013.bindTooltip(
+                `<div>
+                     Дворец князя Олега
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f84cea4e9a4c3c23bf2a989c7e68b013.setIcon(icon_bdb047011beb5211a4c82c29060eb54a);
+            
+    
+            var marker_4d9f538c75275816b03e11fefe716700 = L.marker(
+                [54.6294, 39.7353],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_985833b6da91d9820bce89f549b66536 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e84df5d6e311c9e1a5fe9f984b12b144 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_d960aac7f03ac6daac4bf3005c5b84aa = $(`<div id="html_d960aac7f03ac6daac4bf3005c5b84aa" style="width: 100.0%; height: 100.0%;"><b>Певческий корпус Владычного двора</b><br>Историческая постройка на территории кремля</div>`)[0];
+                popup_e84df5d6e311c9e1a5fe9f984b12b144.setContent(html_d960aac7f03ac6daac4bf3005c5b84aa);
+            
+        
+
+        marker_4d9f538c75275816b03e11fefe716700.bindPopup(popup_e84df5d6e311c9e1a5fe9f984b12b144)
+        ;
+
+        
+    
+    
+            marker_4d9f538c75275816b03e11fefe716700.bindTooltip(
+                `<div>
+                     Певческий корпус Владычного двора
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4d9f538c75275816b03e11fefe716700.setIcon(icon_985833b6da91d9820bce89f549b66536);
+            
+    
+            var marker_64c65144d4534de7e8943792511d71e5 = L.marker(
+                [54.6301, 39.7363],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_0a0fcea8e0cb32300358091f26c10fbc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b21573e5aa612418699b43e110341026 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8a0f9c82f310263eb964f0111b8b5892 = $(`<div id="html_8a0f9c82f310263eb964f0111b8b5892" style="width: 100.0%; height: 100.0%;"><b>Дмитровские (Глебовские) ворота</b><br>Проездные ворота кремля XVII века</div>`)[0];
+                popup_b21573e5aa612418699b43e110341026.setContent(html_8a0f9c82f310263eb964f0111b8b5892);
+            
+        
+
+        marker_64c65144d4534de7e8943792511d71e5.bindPopup(popup_b21573e5aa612418699b43e110341026)
+        ;
+
+        
+    
+    
+            marker_64c65144d4534de7e8943792511d71e5.bindTooltip(
+                `<div>
+                     Дмитровские (Глебовские) ворота
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_64c65144d4534de7e8943792511d71e5.setIcon(icon_0a0fcea8e0cb32300358091f26c10fbc);
+            
+    
+            var marker_1565d5bb0d4287c68fa0c21d3ec6eb0c = L.marker(
+                [54.6288, 39.7368],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_66be50cb179cd5dc64132662d4dbd621 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_695229b567e3ebec9131a3bc64977108 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_68187c4435f1323f40b217516e824a54 = $(`<div id="html_68187c4435f1323f40b217516e824a54" style="width: 100.0%; height: 100.0%;"><b>Памятник Олегу Рязанскому</b><br>Конная статуя работы Зураба Церетели на Соборной площади</div>`)[0];
+                popup_695229b567e3ebec9131a3bc64977108.setContent(html_68187c4435f1323f40b217516e824a54);
+            
+        
+
+        marker_1565d5bb0d4287c68fa0c21d3ec6eb0c.bindPopup(popup_695229b567e3ebec9131a3bc64977108)
+        ;
+
+        
+    
+    
+            marker_1565d5bb0d4287c68fa0c21d3ec6eb0c.bindTooltip(
+                `<div>
+                     Памятник Олегу Рязанскому
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1565d5bb0d4287c68fa0c21d3ec6eb0c.setIcon(icon_66be50cb179cd5dc64132662d4dbd621);
+            
+    
+            var marker_8845f092e92f6c44e223833f02960232 = L.marker(
+                [54.628, 39.73],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_7db18fed4c1f12ee517e8ed6013d307d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_94f4c2c125d4a0b105f81e91192ac539 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_30b9f2876f806233871b455d8687e819 = $(`<div id="html_30b9f2876f806233871b455d8687e819" style="width: 100.0%; height: 100.0%;"><b>Памятник Евпатию Коловрату</b><br>Памятник легендарному рязанскому воеводе на ул. Почтовой</div>`)[0];
+                popup_94f4c2c125d4a0b105f81e91192ac539.setContent(html_30b9f2876f806233871b455d8687e819);
+            
+        
+
+        marker_8845f092e92f6c44e223833f02960232.bindPopup(popup_94f4c2c125d4a0b105f81e91192ac539)
+        ;
+
+        
+    
+    
+            marker_8845f092e92f6c44e223833f02960232.bindTooltip(
+                `<div>
+                     Памятник Евпатию Коловрату
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8845f092e92f6c44e223833f02960232.setIcon(icon_7db18fed4c1f12ee517e8ed6013d307d);
+            
+    
+            var marker_e60e8d3b1da440a9aa82f0f6666f81d5 = L.marker(
+                [54.6275, 39.734],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_aebf937dd5d4ef6069e728e1c3638a8e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e0726a0844584b1cdce2986d4b38fb4b = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8fe776d99ea64f919aaa6ef85f22bedb = $(`<div id="html_8fe776d99ea64f919aaa6ef85f22bedb" style="width: 100.0%; height: 100.0%;"><b>Соборный парк</b><br>Парк рядом с кремлём, популярное место прогулок</div>`)[0];
+                popup_e0726a0844584b1cdce2986d4b38fb4b.setContent(html_8fe776d99ea64f919aaa6ef85f22bedb);
+            
+        
+
+        marker_e60e8d3b1da440a9aa82f0f6666f81d5.bindPopup(popup_e0726a0844584b1cdce2986d4b38fb4b)
+        ;
+
+        
+    
+    
+            marker_e60e8d3b1da440a9aa82f0f6666f81d5.bindTooltip(
+                `<div>
+                     Соборный парк
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e60e8d3b1da440a9aa82f0f6666f81d5.setIcon(icon_aebf937dd5d4ef6069e728e1c3638a8e);
+            
+    
+            var marker_b2003da044733740d80b86a48a23b7fb = L.marker(
+                [54.6278, 39.7345],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_8c725e098615f79b094dd77d3f580a24 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_91c96f2e280a8fca744465327d2b0bda = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_852a3359dc2ebb10712b17d55e367e85 = $(`<div id="html_852a3359dc2ebb10712b17d55e367e85" style="width: 100.0%; height: 100.0%;"><b>Часовня в честь 900-летия Рязани</b><br>Небольшая часовня в Соборном парке</div>`)[0];
+                popup_91c96f2e280a8fca744465327d2b0bda.setContent(html_852a3359dc2ebb10712b17d55e367e85);
+            
+        
+
+        marker_b2003da044733740d80b86a48a23b7fb.bindPopup(popup_91c96f2e280a8fca744465327d2b0bda)
+        ;
+
+        
+    
+    
+            marker_b2003da044733740d80b86a48a23b7fb.bindTooltip(
+                `<div>
+                     Часовня в честь 900-летия Рязани
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b2003da044733740d80b86a48a23b7fb.setIcon(icon_8c725e098615f79b094dd77d3f580a24);
+            
+    
+            var marker_61af011170f0aa76a74ea0ae37065e3d = L.marker(
+                [54.633, 39.7375],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_b5f864ec41025de02c8f5d7942c5c8cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5809994cb913ad4f759ea95070e0ed50 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b0129a237dff06a4c0b1406f28a80871 = $(`<div id="html_b0129a237dff06a4c0b1406f28a80871" style="width: 100.0%; height: 100.0%;"><b>Набережная реки Трубеж</b><br>Живописная прогулочная набережная у стен кремля</div>`)[0];
+                popup_5809994cb913ad4f759ea95070e0ed50.setContent(html_b0129a237dff06a4c0b1406f28a80871);
+            
+        
+
+        marker_61af011170f0aa76a74ea0ae37065e3d.bindPopup(popup_5809994cb913ad4f759ea95070e0ed50)
+        ;
+
+        
+    
+    
+            marker_61af011170f0aa76a74ea0ae37065e3d.bindTooltip(
+                `<div>
+                     Набережная реки Трубеж
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_61af011170f0aa76a74ea0ae37065e3d.setIcon(icon_b5f864ec41025de02c8f5d7942c5c8cc);
+            
+    
+            var marker_ff7c72e99f52ac929dfbac13326b834a = L.marker(
+                [54.6335, 39.738],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_f6e19cc45fab66253bbf04450cf97c08 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e5d9416ac828f59f74d1cbf305adce8a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_3764d95ca3e1f23dde801bbc9455c6b4 = $(`<div id="html_3764d95ca3e1f23dde801bbc9455c6b4" style="width: 100.0%; height: 100.0%;"><b>Памятник Сергею Есенину</b><br>Памятник поэту на набережной, у церкви Спаса-на-Яру</div>`)[0];
+                popup_e5d9416ac828f59f74d1cbf305adce8a.setContent(html_3764d95ca3e1f23dde801bbc9455c6b4);
+            
+        
+
+        marker_ff7c72e99f52ac929dfbac13326b834a.bindPopup(popup_e5d9416ac828f59f74d1cbf305adce8a)
+        ;
+
+        
+    
+    
+            marker_ff7c72e99f52ac929dfbac13326b834a.bindTooltip(
+                `<div>
+                     Памятник Сергею Есенину
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ff7c72e99f52ac929dfbac13326b834a.setIcon(icon_f6e19cc45fab66253bbf04450cf97c08);
+            
+    
+            var marker_33eeab91700a77a3da797a43d296c3c2 = L.marker(
+                [54.6332, 39.7378],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_09c2ccbf1babe378cdc9f57cb38b5330 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f6d990daef45ee034a301b304625a64 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a58ec79d40de18d26a39e9188cda8504 = $(`<div id="html_a58ec79d40de18d26a39e9188cda8504" style="width: 100.0%; height: 100.0%;"><b>Церковь Спаса-на-Яру</b><br>Действующий храм XVII века на высоком берегу Трубежа</div>`)[0];
+                popup_5f6d990daef45ee034a301b304625a64.setContent(html_a58ec79d40de18d26a39e9188cda8504);
+            
+        
+
+        marker_33eeab91700a77a3da797a43d296c3c2.bindPopup(popup_5f6d990daef45ee034a301b304625a64)
+        ;
+
+        
+    
+    
+            marker_33eeab91700a77a3da797a43d296c3c2.bindTooltip(
+                `<div>
+                     Церковь Спаса-на-Яру
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_33eeab91700a77a3da797a43d296c3c2.setIcon(icon_09c2ccbf1babe378cdc9f57cb38b5330);
+            
+    
+            var marker_7f72f4ed4a403bdc1176de54466956ab = L.marker(
+                [54.632, 39.737],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_d555f2163b9746fdd59c43f947bfcda8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb454f704130170554b196aea6e535e7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_618cdeffd7ac3ee74e6831be39bd78f9 = $(`<div id="html_618cdeffd7ac3ee74e6831be39bd78f9" style="width: 100.0%; height: 100.0%;"><b>Глебов мост</b><br>Пешеходный мост с коваными фонарями, вид на кремль</div>`)[0];
+                popup_fb454f704130170554b196aea6e535e7.setContent(html_618cdeffd7ac3ee74e6831be39bd78f9);
+            
+        
+
+        marker_7f72f4ed4a403bdc1176de54466956ab.bindPopup(popup_fb454f704130170554b196aea6e535e7)
+        ;
+
+        
+    
+    
+            marker_7f72f4ed4a403bdc1176de54466956ab.bindTooltip(
+                `<div>
+                     Глебов мост
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7f72f4ed4a403bdc1176de54466956ab.setIcon(icon_d555f2163b9746fdd59c43f947bfcda8);
+            
+    
+            var marker_67375890411c0d56b7759d2a5e73c754 = L.marker(
+                [54.627, 39.7315],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_6a9c6f895d69d88bbcd262ad4503d1d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2ca6ff5bb94766a2814c24d7671aedde = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_58f43fd679ec08cbe72b4756bccf342c = $(`<div id="html_58f43fd679ec08cbe72b4756bccf342c" style="width: 100.0%; height: 100.0%;"><b>Улица Почтовая</b><br>Главная пешеходная улица центра, местный «Арбат»</div>`)[0];
+                popup_2ca6ff5bb94766a2814c24d7671aedde.setContent(html_58f43fd679ec08cbe72b4756bccf342c);
+            
+        
+
+        marker_67375890411c0d56b7759d2a5e73c754.bindPopup(popup_2ca6ff5bb94766a2814c24d7671aedde)
+        ;
+
+        
+    
+    
+            marker_67375890411c0d56b7759d2a5e73c754.bindTooltip(
+                `<div>
+                     Улица Почтовая
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_67375890411c0d56b7759d2a5e73c754.setIcon(icon_6a9c6f895d69d88bbcd262ad4503d1d8);
+            
+    
+            var marker_f6e94d4d948c03212109dcced9f23bec = L.marker(
+                [54.6265, 39.731],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_59ca2b5538f7e3fcf343ee60266b962c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe4e25c9d5646d1431ba0d802db4e0e8 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_20460d46a511da97adb43943fa147211 = $(`<div id="html_20460d46a511da97adb43943fa147211" style="width: 100.0%; height: 100.0%;"><b>Памятник Ленину на Почтовой площади</b><br>Памятник в начале пешеходной зоны</div>`)[0];
+                popup_fe4e25c9d5646d1431ba0d802db4e0e8.setContent(html_20460d46a511da97adb43943fa147211);
+            
+        
+
+        marker_f6e94d4d948c03212109dcced9f23bec.bindPopup(popup_fe4e25c9d5646d1431ba0d802db4e0e8)
+        ;
+
+        
+    
+    
+            marker_f6e94d4d948c03212109dcced9f23bec.bindTooltip(
+                `<div>
+                     Памятник Ленину на Почтовой площади
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f6e94d4d948c03212109dcced9f23bec.setIcon(icon_59ca2b5538f7e3fcf343ee60266b962c);
+            
+    
+            var marker_a7e050433c921749de3e91235fd4e81c = L.marker(
+                [54.6268, 39.7318],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_ba42f1dbf571c19405104a3696dd0156 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_21cab3d0fc62bc16dd7d677694f41940 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a271db6016efa3c5a388b9f14ccf2e10 = $(`<div id="html_a271db6016efa3c5a388b9f14ccf2e10" style="width: 100.0%; height: 100.0%;"><b>Скульптура «Грибы с глазами»</b><br>Главный арт-объект города в Нижнем городском саду</div>`)[0];
+                popup_21cab3d0fc62bc16dd7d677694f41940.setContent(html_a271db6016efa3c5a388b9f14ccf2e10);
+            
+        
+
+        marker_a7e050433c921749de3e91235fd4e81c.bindPopup(popup_21cab3d0fc62bc16dd7d677694f41940)
+        ;
+
+        
+    
+    
+            marker_a7e050433c921749de3e91235fd4e81c.bindTooltip(
+                `<div>
+                     Скульптура «Грибы с глазами»
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a7e050433c921749de3e91235fd4e81c.setIcon(icon_ba42f1dbf571c19405104a3696dd0156);
+            
+    
+            var marker_ca1e111460a261112a7ab6393f0ad417 = L.marker(
+                [54.6225, 39.7395],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_2f4391e09b657c61c5458fb6acca0fe0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fdf3546cf0764551d2369e8650baa950 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_293026efed0783f55a63980294387291 = $(`<div id="html_293026efed0783f55a63980294387291" style="width: 100.0%; height: 100.0%;"><b>Памятник «Лида и Шурик»</b><br>Бронзовые герои фильма «Операция Ы» у РГУ им. Есенина</div>`)[0];
+                popup_fdf3546cf0764551d2369e8650baa950.setContent(html_293026efed0783f55a63980294387291);
+            
+        
+
+        marker_ca1e111460a261112a7ab6393f0ad417.bindPopup(popup_fdf3546cf0764551d2369e8650baa950)
+        ;
+
+        
+    
+    
+            marker_ca1e111460a261112a7ab6393f0ad417.bindTooltip(
+                `<div>
+                     Памятник «Лида и Шурик»
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ca1e111460a261112a7ab6393f0ad417.setIcon(icon_2f4391e09b657c61c5458fb6acca0fe0);
+            
+    
+            var marker_de29ac3c77bc134a5117d32520dd3025 = L.marker(
+                [54.6255, 39.7385],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_4d04df84d5a3805f2bebc203070082ed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_42b85c8f37e39afcd56c7dea17767bd7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_e14d377e0713683e55cb3ac81dd8a1fb = $(`<div id="html_e14d377e0713683e55cb3ac81dd8a1fb" style="width: 100.0%; height: 100.0%;"><b>Благовещенская церковь</b><br>Храм XVII века на пересечении улиц Затинной и Свободы</div>`)[0];
+                popup_42b85c8f37e39afcd56c7dea17767bd7.setContent(html_e14d377e0713683e55cb3ac81dd8a1fb);
+            
+        
+
+        marker_de29ac3c77bc134a5117d32520dd3025.bindPopup(popup_42b85c8f37e39afcd56c7dea17767bd7)
+        ;
+
+        
+    
+    
+            marker_de29ac3c77bc134a5117d32520dd3025.bindTooltip(
+                `<div>
+                     Благовещенская церковь
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_de29ac3c77bc134a5117d32520dd3025.setIcon(icon_4d04df84d5a3805f2bebc203070082ed);
+            
+    
+            var marker_9b2870555786623be5611925df6db2cf = L.marker(
+                [54.611, 39.742],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_30f6da707f48a43a3f3f7a69b1df6fd2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dad991b90b06fdc8611552c86aa7e560 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_876fc6f04d805125a77271c8f3321b6a = $(`<div id="html_876fc6f04d805125a77271c8f3321b6a" style="width: 100.0%; height: 100.0%;"><b>Свято-Троицкий монастырь</b><br>Действующий мужской монастырь с 700-летней историей</div>`)[0];
+                popup_dad991b90b06fdc8611552c86aa7e560.setContent(html_876fc6f04d805125a77271c8f3321b6a);
+            
+        
+
+        marker_9b2870555786623be5611925df6db2cf.bindPopup(popup_dad991b90b06fdc8611552c86aa7e560)
+        ;
+
+        
+    
+    
+            marker_9b2870555786623be5611925df6db2cf.bindTooltip(
+                `<div>
+                     Свято-Троицкий монастырь
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9b2870555786623be5611925df6db2cf.setIcon(icon_30f6da707f48a43a3f3f7a69b1df6fd2);
+            
+    
+            var marker_2c71946640840b8eb84243803679bfd2 = L.marker(
+                [54.624, 39.742],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_a5a22c7bc78fb1c885b72c1851f62ade = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2d9ee15971b2cfb15ae34672ec942c52 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_345d27d9e1f0719efd3c91801bc92b59 = $(`<div id="html_345d27d9e1f0719efd3c91801bc92b59" style="width: 100.0%; height: 100.0%;"><b>Казанский женский монастырь</b><br>Женский монастырь на улице Ферманова</div>`)[0];
+                popup_2d9ee15971b2cfb15ae34672ec942c52.setContent(html_345d27d9e1f0719efd3c91801bc92b59);
+            
+        
+
+        marker_2c71946640840b8eb84243803679bfd2.bindPopup(popup_2d9ee15971b2cfb15ae34672ec942c52)
+        ;
+
+        
+    
+    
+            marker_2c71946640840b8eb84243803679bfd2.bindTooltip(
+                `<div>
+                     Казанский женский монастырь
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2c71946640840b8eb84243803679bfd2.setIcon(icon_a5a22c7bc78fb1c885b72c1851f62ade);
+            
+    
+            var marker_0a26fad22fd1dab8e118a11b57779710 = L.marker(
+                [54.6217, 39.7192],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_2b1559458b790c3ea4984f1c3b282f39 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bcff2e074597a6c7a1dd80a8a7e72778 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a1b9a46c4189939f5af47f30c80c344c = $(`<div id="html_a1b9a46c4189939f5af47f30c80c344c" style="width: 100.0%; height: 100.0%;"><b>Памятник Василию Маргелову</b><br>Памятник основателю ВДВ рядом с музеем воздушно-десантных войск</div>`)[0];
+                popup_bcff2e074597a6c7a1dd80a8a7e72778.setContent(html_a1b9a46c4189939f5af47f30c80c344c);
+            
+        
+
+        marker_0a26fad22fd1dab8e118a11b57779710.bindPopup(popup_bcff2e074597a6c7a1dd80a8a7e72778)
+        ;
+
+        
+    
+    
+            marker_0a26fad22fd1dab8e118a11b57779710.bindTooltip(
+                `<div>
+                     Памятник Василию Маргелову
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0a26fad22fd1dab8e118a11b57779710.setIcon(icon_2b1559458b790c3ea4984f1c3b282f39);
+            
+    
+            var marker_0b475e29d655e5864488e54249b95114 = L.marker(
+                [54.613, 39.725],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_7d696fb74619fa76510c53a263b4912e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f62466f6bba4be8439c5058089e5ea8 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_53650a8e80d405589963ae828044ba83 = $(`<div id="html_53650a8e80d405589963ae828044ba83" style="width: 100.0%; height: 100.0%;"><b>Мемориал Победы</b><br>Обелиск с орденом Победы и Вечным огнём</div>`)[0];
+                popup_4f62466f6bba4be8439c5058089e5ea8.setContent(html_53650a8e80d405589963ae828044ba83);
+            
+        
+
+        marker_0b475e29d655e5864488e54249b95114.bindPopup(popup_4f62466f6bba4be8439c5058089e5ea8)
+        ;
+
+        
+    
+    
+            marker_0b475e29d655e5864488e54249b95114.bindTooltip(
+                `<div>
+                     Мемориал Победы
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0b475e29d655e5864488e54249b95114.setIcon(icon_7d696fb74619fa76510c53a263b4912e);
+            
+    
+            var marker_a825ce87bb074781e5d91aef07d783e2 = L.marker(
+                [54.6195, 39.726],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_fe7e3d4f151001f287b1fe754ef25c0f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec00ac0f9803d3ee18f2e2cd3cbbc2f4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f25567063a19bae63e1104e3e46f91d2 = $(`<div id="html_f25567063a19bae63e1104e3e46f91d2" style="width: 100.0%; height: 100.0%;"><b>Скульптура «Рязанский косопуз»</b><br>Скульптура мастерового плотника в Новослободском сквере</div>`)[0];
+                popup_ec00ac0f9803d3ee18f2e2cd3cbbc2f4.setContent(html_f25567063a19bae63e1104e3e46f91d2);
+            
+        
+
+        marker_a825ce87bb074781e5d91aef07d783e2.bindPopup(popup_ec00ac0f9803d3ee18f2e2cd3cbbc2f4)
+        ;
+
+        
+    
+    
+            marker_a825ce87bb074781e5d91aef07d783e2.bindTooltip(
+                `<div>
+                     Скульптура «Рязанский косопуз»
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a825ce87bb074781e5d91aef07d783e2.setIcon(icon_fe7e3d4f151001f287b1fe754ef25c0f);
+            
+    
+            var marker_41266e64c72912e4468bc0deb8c6faf8 = L.marker(
+                [54.627, 39.7295],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_26a40a8cdefbe91c09e6aca15e4b9c03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e5ad211b2a417a5baf18b9c29c3ad56 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f35d3a2fb3e39fe7b822aadf44f968c4 = $(`<div id="html_f35d3a2fb3e39fe7b822aadf44f968c4" style="width: 100.0%; height: 100.0%;"><b>Рязанский государственный театр драмы</b><br>Драматический театр им. А.Н. Островского</div>`)[0];
+                popup_9e5ad211b2a417a5baf18b9c29c3ad56.setContent(html_f35d3a2fb3e39fe7b822aadf44f968c4);
+            
+        
+
+        marker_41266e64c72912e4468bc0deb8c6faf8.bindPopup(popup_9e5ad211b2a417a5baf18b9c29c3ad56)
+        ;
+
+        
+    
+    
+            marker_41266e64c72912e4468bc0deb8c6faf8.bindTooltip(
+                `<div>
+                     Рязанский государственный театр драмы
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_41266e64c72912e4468bc0deb8c6faf8.setIcon(icon_26a40a8cdefbe91c09e6aca15e4b9c03);
+            
+    
+            var marker_daea8a68cb4caeb2be4468e75daf4da3 = L.marker(
+                [54.626, 39.7305],
+                {
+}
+            ).addTo(marker_cluster_011cc0885ae7745fe95a99fcb95bd32b);
+        
+    
+            var icon_35bbc360f05c62b0881ce43ba7aa4cd6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "landmark",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_55beddba6c6f3ea6a44f67fe3c510236 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_7673a59307af5a5673158c9b081abd99 = $(`<div id="html_7673a59307af5a5673158c9b081abd99" style="width: 100.0%; height: 100.0%;"><b>Рязанский государственный цирк</b><br>Цирк в центре города, рядом с променадом на ул. Ленина</div>`)[0];
+                popup_55beddba6c6f3ea6a44f67fe3c510236.setContent(html_7673a59307af5a5673158c9b081abd99);
+            
+        
+
+        marker_daea8a68cb4caeb2be4468e75daf4da3.bindPopup(popup_55beddba6c6f3ea6a44f67fe3c510236)
+        ;
+
+        
+    
+    
+            marker_daea8a68cb4caeb2be4468e75daf4da3.bindTooltip(
+                `<div>
+                     Рязанский государственный цирк
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_daea8a68cb4caeb2be4468e75daf4da3.setIcon(icon_35bbc360f05c62b0881ce43ba7aa4cd6);
+            
+    
+            marker_cluster_011cc0885ae7745fe95a99fcb95bd32b.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+            var feature_group_1f60b3a656c96d6965fce0edbd331572 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_851f9119ba7e13619ac001c1d2de2af7 = L.marker(
+                [54.6296, 39.7354],
+                {
+}
+            ).addTo(feature_group_1f60b3a656c96d6965fce0edbd331572);
+        
+    
+            var icon_5c79b23b5d7f73a25e89f8ada6a3cfc4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_37bcaf776831186a156d58a4acef991a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_9c3734fe665a1d29c2920fbd7a1d564f = $(`<div id="html_9c3734fe665a1d29c2920fbd7a1d564f" style="width: 100.0%; height: 100.0%;"><b>Рязанский историко-архитектурный музей-заповедник</b><br>Главный музей города на территории кремля, основан в 1884 году</div>`)[0];
+                popup_37bcaf776831186a156d58a4acef991a.setContent(html_9c3734fe665a1d29c2920fbd7a1d564f);
+            
+        
+
+        marker_851f9119ba7e13619ac001c1d2de2af7.bindPopup(popup_37bcaf776831186a156d58a4acef991a)
+        ;
+
+        
+    
+    
+            marker_851f9119ba7e13619ac001c1d2de2af7.bindTooltip(
+                `<div>
+                     Рязанский историко-архитектурный музей-заповедник
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_851f9119ba7e13619ac001c1d2de2af7.setIcon(icon_5c79b23b5d7f73a25e89f8ada6a3cfc4);
+            
+    
+            var marker_341ff75e2c0f096186e429913d40453c = L.marker(
+                [54.6215, 39.719],
+                {
+}
+            ).addTo(feature_group_1f60b3a656c96d6965fce0edbd331572);
+        
+    
+            var icon_566af9d3fcdcb73b4740755acd640157 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3a9281d4b03d06d6857d568fa6be6ba5 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a7063789ac43c98206d4139da46a6fb2 = $(`<div id="html_a7063789ac43c98206d4139da46a6fb2" style="width: 100.0%; height: 100.0%;"><b>Музей истории Воздушно-десантных войск</b><br>Уникальный музей истории ВДВ России в здании бывшей духовной семинарии</div>`)[0];
+                popup_3a9281d4b03d06d6857d568fa6be6ba5.setContent(html_a7063789ac43c98206d4139da46a6fb2);
+            
+        
+
+        marker_341ff75e2c0f096186e429913d40453c.bindPopup(popup_3a9281d4b03d06d6857d568fa6be6ba5)
+        ;
+
+        
+    
+    
+            marker_341ff75e2c0f096186e429913d40453c.bindTooltip(
+                `<div>
+                     Музей истории Воздушно-десантных войск
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_341ff75e2c0f096186e429913d40453c.setIcon(icon_566af9d3fcdcb73b4740755acd640157);
+            
+    
+            var marker_cc67cac639ad8c0274f5550cb2e329fd = L.marker(
+                [54.6222, 39.713],
+                {
+}
+            ).addTo(feature_group_1f60b3a656c96d6965fce0edbd331572);
+        
+    
+            var icon_000b0c47733e68bada11cde6ebbae25e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb26551bd63cc0336a2e546d969aef53 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_d847c84f19d34ded1a8855e809c92b70 = $(`<div id="html_d847c84f19d34ded1a8855e809c92b70" style="width: 100.0%; height: 100.0%;"><b>Мемориальный музей-усадьба академика И.П. Павлова</b><br>Дом-музей физиолога, лауреата Нобелевской премии</div>`)[0];
+                popup_eb26551bd63cc0336a2e546d969aef53.setContent(html_d847c84f19d34ded1a8855e809c92b70);
+            
+        
+
+        marker_cc67cac639ad8c0274f5550cb2e329fd.bindPopup(popup_eb26551bd63cc0336a2e546d969aef53)
+        ;
+
+        
+    
+    
+            marker_cc67cac639ad8c0274f5550cb2e329fd.bindTooltip(
+                `<div>
+                     Мемориальный музей-усадьба академика И.П. Павлова
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cc67cac639ad8c0274f5550cb2e329fd.setIcon(icon_000b0c47733e68bada11cde6ebbae25e);
+            
+    
+            var marker_20b03973d11c68b6d63ee7e42b28c725 = L.marker(
+                [54.627, 39.737],
+                {
+}
+            ).addTo(feature_group_1f60b3a656c96d6965fce0edbd331572);
+        
+    
+            var icon_03b8c2f4a0c1c5ab54564450f46ee1d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9247d98fbd985de46ee963830c8f08d = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_9d1ba22262bd9a6a2453a1ef765eee48 = $(`<div id="html_9d1ba22262bd9a6a2453a1ef765eee48" style="width: 100.0%; height: 100.0%;"><b>Рязанский областной художественный музей им. И.П. Пожалостина</b><br>Собрание живописи и искусства XV–XX веков на ул. Свободы, 57</div>`)[0];
+                popup_c9247d98fbd985de46ee963830c8f08d.setContent(html_9d1ba22262bd9a6a2453a1ef765eee48);
+            
+        
+
+        marker_20b03973d11c68b6d63ee7e42b28c725.bindPopup(popup_c9247d98fbd985de46ee963830c8f08d)
+        ;
+
+        
+    
+    
+            marker_20b03973d11c68b6d63ee7e42b28c725.bindTooltip(
+                `<div>
+                     Рязанский областной художественный музей им. И.П. Пожалостина
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_20b03973d11c68b6d63ee7e42b28c725.setIcon(icon_03b8c2f4a0c1c5ab54564450f46ee1d0);
+            
+    
+            var marker_60bd5676f9999efc96a159d9a006fbff = L.marker(
+                [54.6205, 39.716],
+                {
+}
+            ).addTo(feature_group_1f60b3a656c96d6965fce0edbd331572);
+        
+    
+            var icon_60f0234041c914ba30b61012d6ac036d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47392b8d89d5e1bf856df22e0a1bbc2a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_edac3cedcf9c106b74b0bbd31e763aa0 = $(`<div id="html_edac3cedcf9c106b74b0bbd31e763aa0" style="width: 100.0%; height: 100.0%;"><b>Картинная галерея им. Виктора Иванова</b><br>Галерея на Первомайском проспекте, посвящённая рязанскому живописцу</div>`)[0];
+                popup_47392b8d89d5e1bf856df22e0a1bbc2a.setContent(html_edac3cedcf9c106b74b0bbd31e763aa0);
+            
+        
+
+        marker_60bd5676f9999efc96a159d9a006fbff.bindPopup(popup_47392b8d89d5e1bf856df22e0a1bbc2a)
+        ;
+
+        
+    
+    
+            marker_60bd5676f9999efc96a159d9a006fbff.bindTooltip(
+                `<div>
+                     Картинная галерея им. Виктора Иванова
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_60bd5676f9999efc96a159d9a006fbff.setIcon(icon_60f0234041c914ba30b61012d6ac036d);
+            
+    
+            var marker_ccec48996d24bb7f4e817ba474a0a501 = L.marker(
+                [54.6187, 39.7085],
+                {
+}
+            ).addTo(feature_group_1f60b3a656c96d6965fce0edbd331572);
+        
+    
+            var icon_dbc7f51fa88e45725056125108f4bdf3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c17d143c477af86c435d7906e66e5de = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a1a1ff0c29fdcee1a394756c7be2c37c = $(`<div id="html_a1a1ff0c29fdcee1a394756c7be2c37c" style="width: 100.0%; height: 100.0%;"><b>Рязанский планетарий</b><br>Астрономический музей и обсерватория</div>`)[0];
+                popup_4c17d143c477af86c435d7906e66e5de.setContent(html_a1a1ff0c29fdcee1a394756c7be2c37c);
+            
+        
+
+        marker_ccec48996d24bb7f4e817ba474a0a501.bindPopup(popup_4c17d143c477af86c435d7906e66e5de)
+        ;
+
+        
+    
+    
+            marker_ccec48996d24bb7f4e817ba474a0a501.bindTooltip(
+                `<div>
+                     Рязанский планетарий
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ccec48996d24bb7f4e817ba474a0a501.setIcon(icon_dbc7f51fa88e45725056125108f4bdf3);
+            
+    
+            feature_group_1f60b3a656c96d6965fce0edbd331572.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+            var marker_cluster_36782b085112c789a891bbfdefabec96 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_73d3e42c9b56bb04d58b13d2d0219995 = L.marker(
+                [54.621, 39.727],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_2b91aa6d6204bfc0e2fb641be9d94da4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e809df8dadecb53d7834b5d7c26716d9 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_91eae05d03d2bce4e033a780b28653e8 = $(`<div id="html_91eae05d03d2bce4e033a780b28653e8" style="width: 100.0%; height: 100.0%;"><b>Отель Форум</b><br>Отель 4 звезды для деловых поездок</div>`)[0];
+                popup_e809df8dadecb53d7834b5d7c26716d9.setContent(html_91eae05d03d2bce4e033a780b28653e8);
+            
+        
+
+        marker_73d3e42c9b56bb04d58b13d2d0219995.bindPopup(popup_e809df8dadecb53d7834b5d7c26716d9)
+        ;
+
+        
+    
+    
+            marker_73d3e42c9b56bb04d58b13d2d0219995.bindTooltip(
+                `<div>
+                     Отель Форум
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73d3e42c9b56bb04d58b13d2d0219995.setIcon(icon_2b91aa6d6204bfc0e2fb641be9d94da4);
+            
+    
+            var marker_014fdad31dba795565fefafa75b424b4 = L.marker(
+                [54.61, 39.716],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_871556b562228954db6bee6cbb0f2d99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb2cd994c8779403b164e02d1e3a4320 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_9c0a46c55375e6830f6d7feceedfb586 = $(`<div id="html_9c0a46c55375e6830f6d7feceedfb586" style="width: 100.0%; height: 100.0%;"><b>Гостиница Приокская</b><br>Гостиница в центральной части города</div>`)[0];
+                popup_bb2cd994c8779403b164e02d1e3a4320.setContent(html_9c0a46c55375e6830f6d7feceedfb586);
+            
+        
+
+        marker_014fdad31dba795565fefafa75b424b4.bindPopup(popup_bb2cd994c8779403b164e02d1e3a4320)
+        ;
+
+        
+    
+    
+            marker_014fdad31dba795565fefafa75b424b4.bindTooltip(
+                `<div>
+                     Гостиница Приокская
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_014fdad31dba795565fefafa75b424b4.setIcon(icon_871556b562228954db6bee6cbb0f2d99);
+            
+    
+            var marker_63cf788eeac9d2905c2b5df4981f824b = L.marker(
+                [54.625, 39.729],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_f99fd7e54b7f9cddc9c56bce3943fdbd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1c4ac5cb141fb7fd4b283dc94f8bdfc4 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_a37067bb72c789dae397b48da782e84c = $(`<div id="html_a37067bb72c789dae397b48da782e84c" style="width: 100.0%; height: 100.0%;"><b>Отель Женева</b><br>Отель менее километра от кремля</div>`)[0];
+                popup_1c4ac5cb141fb7fd4b283dc94f8bdfc4.setContent(html_a37067bb72c789dae397b48da782e84c);
+            
+        
+
+        marker_63cf788eeac9d2905c2b5df4981f824b.bindPopup(popup_1c4ac5cb141fb7fd4b283dc94f8bdfc4)
+        ;
+
+        
+    
+    
+            marker_63cf788eeac9d2905c2b5df4981f824b.bindTooltip(
+                `<div>
+                     Отель Женева
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_63cf788eeac9d2905c2b5df4981f824b.setIcon(icon_f99fd7e54b7f9cddc9c56bce3943fdbd);
+            
+    
+            var marker_1302d909efbdfa97bdd1ee34b76c8da7 = L.marker(
+                [54.624, 39.731],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_21b058cd747185efa74c5003dbf697d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f859a78ceb20a796cdf12c1df43f63ca = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_716f9979588ccacd92004012f06ae094 = $(`<div id="html_716f9979588ccacd92004012f06ae094" style="width: 100.0%; height: 100.0%;"><b>Гостиница Арагон</b><br>Гостиница с индивидуальным дизайном номеров</div>`)[0];
+                popup_f859a78ceb20a796cdf12c1df43f63ca.setContent(html_716f9979588ccacd92004012f06ae094);
+            
+        
+
+        marker_1302d909efbdfa97bdd1ee34b76c8da7.bindPopup(popup_f859a78ceb20a796cdf12c1df43f63ca)
+        ;
+
+        
+    
+    
+            marker_1302d909efbdfa97bdd1ee34b76c8da7.bindTooltip(
+                `<div>
+                     Гостиница Арагон
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1302d909efbdfa97bdd1ee34b76c8da7.setIcon(icon_21b058cd747185efa74c5003dbf697d1);
+            
+    
+            var marker_2e6e7ae3d6e6f616487cf984ef91cc9f = L.marker(
+                [54.607, 39.708],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_dbb9ed4b3fb0e2f4e270828cb0db37e0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb1a2331c0affb92f4bddbd74a32a185 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_6cb0319c8810b4f03901d2f719987bfc = $(`<div id="html_6cb0319c8810b4f03901d2f719987bfc" style="width: 100.0%; height: 100.0%;"><b>AMAKS Business Hotel</b><br>Сетевой бизнес-отель 4 звезды с рестораном «Есенин»</div>`)[0];
+                popup_bb1a2331c0affb92f4bddbd74a32a185.setContent(html_6cb0319c8810b4f03901d2f719987bfc);
+            
+        
+
+        marker_2e6e7ae3d6e6f616487cf984ef91cc9f.bindPopup(popup_bb1a2331c0affb92f4bddbd74a32a185)
+        ;
+
+        
+    
+    
+            marker_2e6e7ae3d6e6f616487cf984ef91cc9f.bindTooltip(
+                `<div>
+                     AMAKS Business Hotel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2e6e7ae3d6e6f616487cf984ef91cc9f.setIcon(icon_dbb9ed4b3fb0e2f4e270828cb0db37e0);
+            
+    
+            var marker_856f6ebdf48c3c064a884263926e58b9 = L.marker(
+                [54.628, 39.734],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_f97e41943cc3531eb3d4e9d44662b750 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ed261c8d941919658a8c9b070487cd2a = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_5ea3e56e5bfe36527353b0b022877354 = $(`<div id="html_5ea3e56e5bfe36527353b0b022877354" style="width: 100.0%; height: 100.0%;"><b>Мини-отель Лаки</b><br>Мини-отель на Краснорядской улице в центре</div>`)[0];
+                popup_ed261c8d941919658a8c9b070487cd2a.setContent(html_5ea3e56e5bfe36527353b0b022877354);
+            
+        
+
+        marker_856f6ebdf48c3c064a884263926e58b9.bindPopup(popup_ed261c8d941919658a8c9b070487cd2a)
+        ;
+
+        
+    
+    
+            marker_856f6ebdf48c3c064a884263926e58b9.bindTooltip(
+                `<div>
+                     Мини-отель Лаки
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_856f6ebdf48c3c064a884263926e58b9.setIcon(icon_f97e41943cc3531eb3d4e9d44662b750);
+            
+    
+            var marker_df9a12bb9616c12a716b4e79250eecc8 = L.marker(
+                [54.626, 39.732],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_b2acb182623758bf2b8497a67999d6fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0bb37b5380fbd6f4f14dfb7db6a0dd3 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_7a035e2e8a76565a13c28e75453378a2 = $(`<div id="html_7a035e2e8a76565a13c28e75453378a2" style="width: 100.0%; height: 100.0%;"><b>Апарт-отель Ловеч</b><br>Отель квартирного типа с аквазоной</div>`)[0];
+                popup_a0bb37b5380fbd6f4f14dfb7db6a0dd3.setContent(html_7a035e2e8a76565a13c28e75453378a2);
+            
+        
+
+        marker_df9a12bb9616c12a716b4e79250eecc8.bindPopup(popup_a0bb37b5380fbd6f4f14dfb7db6a0dd3)
+        ;
+
+        
+    
+    
+            marker_df9a12bb9616c12a716b4e79250eecc8.bindTooltip(
+                `<div>
+                     Апарт-отель Ловеч
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df9a12bb9616c12a716b4e79250eecc8.setIcon(icon_b2acb182623758bf2b8497a67999d6fb);
+            
+    
+            var marker_be37f9709d29b3970890c1bf162d3ad0 = L.marker(
+                [54.6265, 39.73],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_c958e0d7e57dfeb21f5675179616effc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0507c460f0d875d319100e16bc650e5 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_918f7a4b70092aeec8d5c88c980aed8f = $(`<div id="html_918f7a4b70092aeec8d5c88c980aed8f" style="width: 100.0%; height: 100.0%;"><b>Отель Акварель в сердце Рязани</b><br>Отель с высокой оценкой гостей в центре города</div>`)[0];
+                popup_a0507c460f0d875d319100e16bc650e5.setContent(html_918f7a4b70092aeec8d5c88c980aed8f);
+            
+        
+
+        marker_be37f9709d29b3970890c1bf162d3ad0.bindPopup(popup_a0507c460f0d875d319100e16bc650e5)
+        ;
+
+        
+    
+    
+            marker_be37f9709d29b3970890c1bf162d3ad0.bindTooltip(
+                `<div>
+                     Отель Акварель в сердце Рязани
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_be37f9709d29b3970890c1bf162d3ad0.setIcon(icon_c958e0d7e57dfeb21f5675179616effc);
+            
+    
+            var marker_7ca8bc16d06c1c5b8f4d31e11fb99f98 = L.marker(
+                [54.6255, 39.7285],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_2ca37fe45d2d1102709eab773a694a2a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93f7c30999086c3ffe8108c978e0967c = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_98c471d6adcbcc9d4d408199450b6eb6 = $(`<div id="html_98c471d6adcbcc9d4d408199450b6eb6" style="width: 100.0%; height: 100.0%;"><b>Мини-отель Прованс</b><br>Мини-отель с охраняемой парковкой в центре</div>`)[0];
+                popup_93f7c30999086c3ffe8108c978e0967c.setContent(html_98c471d6adcbcc9d4d408199450b6eb6);
+            
+        
+
+        marker_7ca8bc16d06c1c5b8f4d31e11fb99f98.bindPopup(popup_93f7c30999086c3ffe8108c978e0967c)
+        ;
+
+        
+    
+    
+            marker_7ca8bc16d06c1c5b8f4d31e11fb99f98.bindTooltip(
+                `<div>
+                     Мини-отель Прованс
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7ca8bc16d06c1c5b8f4d31e11fb99f98.setIcon(icon_2ca37fe45d2d1102709eab773a694a2a);
+            
+    
+            var marker_0e62eb75e13646d481e04891a6c6539b = L.marker(
+                [54.618, 39.72],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_6b41af55b820964da5e0d4eaadc0b30f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_280a9524aa956c5a03f1501b13775f69 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_671619620fabcbafc838674a5fe133ad = $(`<div id="html_671619620fabcbafc838674a5fe133ad" style="width: 100.0%; height: 100.0%;"><b>Гостиница Ока</b><br>Гостиница без депозита по карте</div>`)[0];
+                popup_280a9524aa956c5a03f1501b13775f69.setContent(html_671619620fabcbafc838674a5fe133ad);
+            
+        
+
+        marker_0e62eb75e13646d481e04891a6c6539b.bindPopup(popup_280a9524aa956c5a03f1501b13775f69)
+        ;
+
+        
+    
+    
+            marker_0e62eb75e13646d481e04891a6c6539b.bindTooltip(
+                `<div>
+                     Гостиница Ока
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0e62eb75e13646d481e04891a6c6539b.setIcon(icon_6b41af55b820964da5e0d4eaadc0b30f);
+            
+    
+            var marker_486363a04a6190991e3285340179f850 = L.marker(
+                [54.623, 39.736],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_2bed88318cb0a1a208115718eae3f901 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7a375da782d1fc59b21d404977d51d70 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_383b0a45266a0663c8c08474d1d6e0a0 = $(`<div id="html_383b0a45266a0663c8c08474d1d6e0a0" style="width: 100.0%; height: 100.0%;"><b>Отель Сакура Нео</b><br>Отель на улице Грибоедова</div>`)[0];
+                popup_7a375da782d1fc59b21d404977d51d70.setContent(html_383b0a45266a0663c8c08474d1d6e0a0);
+            
+        
+
+        marker_486363a04a6190991e3285340179f850.bindPopup(popup_7a375da782d1fc59b21d404977d51d70)
+        ;
+
+        
+    
+    
+            marker_486363a04a6190991e3285340179f850.bindTooltip(
+                `<div>
+                     Отель Сакура Нео
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_486363a04a6190991e3285340179f850.setIcon(icon_2bed88318cb0a1a208115718eae3f901);
+            
+    
+            var marker_05ff3924c718044e459bac7f1f8212f4 = L.marker(
+                [54.6175, 39.723],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_9d32dcebc56453fd9756cd3dd1054712 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ac1e45069fe99f6252af71c489544ee7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_44a0d5b5758f3aa443b27d6af8a7c8d7 = $(`<div id="html_44a0d5b5758f3aa443b27d6af8a7c8d7" style="width: 100.0%; height: 100.0%;"><b>Отель АвтоДвор</b><br>Отель на улице Лермонтова</div>`)[0];
+                popup_ac1e45069fe99f6252af71c489544ee7.setContent(html_44a0d5b5758f3aa443b27d6af8a7c8d7);
+            
+        
+
+        marker_05ff3924c718044e459bac7f1f8212f4.bindPopup(popup_ac1e45069fe99f6252af71c489544ee7)
+        ;
+
+        
+    
+    
+            marker_05ff3924c718044e459bac7f1f8212f4.bindTooltip(
+                `<div>
+                     Отель АвтоДвор
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_05ff3924c718044e459bac7f1f8212f4.setIcon(icon_9d32dcebc56453fd9756cd3dd1054712);
+            
+    
+            var marker_0410483bd18f1513559277de410b2342 = L.marker(
+                [54.6245, 39.725],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_4ecf1b5047cd4323b0f76178e440b790 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_21365a5200a887fd26dca9b2e5017d62 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_1c1a6201ef8ef0b338dc0585a005e8d0 = $(`<div id="html_1c1a6201ef8ef0b338dc0585a005e8d0" style="width: 100.0%; height: 100.0%;"><b>Отель Greenfeel Рязань</b><br>Отель на Октябрьской улице</div>`)[0];
+                popup_21365a5200a887fd26dca9b2e5017d62.setContent(html_1c1a6201ef8ef0b338dc0585a005e8d0);
+            
+        
+
+        marker_0410483bd18f1513559277de410b2342.bindPopup(popup_21365a5200a887fd26dca9b2e5017d62)
+        ;
+
+        
+    
+    
+            marker_0410483bd18f1513559277de410b2342.bindTooltip(
+                `<div>
+                     Отель Greenfeel Рязань
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0410483bd18f1513559277de410b2342.setIcon(icon_4ecf1b5047cd4323b0f76178e440b790);
+            
+    
+            var marker_c97f56e1eeedeccbad1a95c323ee81cc = L.marker(
+                [54.613, 39.743],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_dff69510f483de0251a1d1e3ee09d4da = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f9ff3514650b04b415b258ff61a07d21 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_f0481da4cd73118b60b0ced2eca36db7 = $(`<div id="html_f0481da4cd73118b60b0ced2eca36db7" style="width: 100.0%; height: 100.0%;"><b>Мини-гостиница Альтаир</b><br>Гостиница на Московском шоссе</div>`)[0];
+                popup_f9ff3514650b04b415b258ff61a07d21.setContent(html_f0481da4cd73118b60b0ced2eca36db7);
+            
+        
+
+        marker_c97f56e1eeedeccbad1a95c323ee81cc.bindPopup(popup_f9ff3514650b04b415b258ff61a07d21)
+        ;
+
+        
+    
+    
+            marker_c97f56e1eeedeccbad1a95c323ee81cc.bindTooltip(
+                `<div>
+                     Мини-гостиница Альтаир
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c97f56e1eeedeccbad1a95c323ee81cc.setIcon(icon_dff69510f483de0251a1d1e3ee09d4da);
+            
+    
+            var marker_78cd6c95d53435c8902b6dd36dcffd16 = L.marker(
+                [54.635, 39.755],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_8f0b43aae2467e34ab0706feb48c90e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_53418879ea0172af2138c80d6ba21d86 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_bc9c7729cdf9136260222087b6c5474b = $(`<div id="html_bc9c7729cdf9136260222087b6c5474b" style="width: 100.0%; height: 100.0%;"><b>Гостиница 1000 и одна ночь</b><br>Гостиница на Касимовском шоссе</div>`)[0];
+                popup_53418879ea0172af2138c80d6ba21d86.setContent(html_bc9c7729cdf9136260222087b6c5474b);
+            
+        
+
+        marker_78cd6c95d53435c8902b6dd36dcffd16.bindPopup(popup_53418879ea0172af2138c80d6ba21d86)
+        ;
+
+        
+    
+    
+            marker_78cd6c95d53435c8902b6dd36dcffd16.bindTooltip(
+                `<div>
+                     Гостиница 1000 и одна ночь
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_78cd6c95d53435c8902b6dd36dcffd16.setIcon(icon_8f0b43aae2467e34ab0706feb48c90e3);
+            
+    
+            var marker_c1c71a674b358d2409c914ab644089fb = L.marker(
+                [54.635, 39.742],
+                {
+}
+            ).addTo(marker_cluster_36782b085112c789a891bbfdefabec96);
+        
+    
+            var icon_ce6e4261a4765e4c7828d24743b20115 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "bed",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6a349413eb891b4752b949f0d6b80207 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_d023d7aa9d1b7b30ec43b967547a84a0 = $(`<div id="html_d023d7aa9d1b7b30ec43b967547a84a0" style="width: 100.0%; height: 100.0%;"><b>Отель Стиляги Сити</b><br>Отель в 2 км от кремля</div>`)[0];
+                popup_6a349413eb891b4752b949f0d6b80207.setContent(html_d023d7aa9d1b7b30ec43b967547a84a0);
+            
+        
+
+        marker_c1c71a674b358d2409c914ab644089fb.bindPopup(popup_6a349413eb891b4752b949f0d6b80207)
+        ;
+
+        
+    
+    
+            marker_c1c71a674b358d2409c914ab644089fb.bindTooltip(
+                `<div>
+                     Отель Стиляги Сити
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c1c71a674b358d2409c914ab644089fb.setIcon(icon_ce6e4261a4765e4c7828d24743b20115);
+            
+    
+            marker_cluster_36782b085112c789a891bbfdefabec96.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+            var feature_group_7e78abd62b4fe18b66661dbf1acc013e = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var heat_map_c0b38d116ff15eff141d18a9f25c73b1 = L.heatLayer(
+                [[54.6288, 39.7348], [54.6273, 39.7332], [54.6328, 39.737], [54.6255, 39.7315], [54.6252, 39.73], [54.6072, 39.7082], [54.622, 39.725], [54.6262, 39.7318], [54.6175, 39.7005], [54.6238, 39.728], [54.6268, 39.7312], [54.6285, 39.7345], [54.618, 39.721], [54.6305, 39.734], [54.6272, 39.7368], [54.62, 39.715]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 22,
+  "blur": 18,
+}
+            );
+        
+    
+            heat_map_c0b38d116ff15eff141d18a9f25c73b1.addTo(feature_group_7e78abd62b4fe18b66661dbf1acc013e);
+        
+    
+            feature_group_7e78abd62b4fe18b66661dbf1acc013e.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+        function geo_json_07976c7679ca331a7fda8acd5570c6d4_styler(feature) {
+            switch(feature.properties.id) {
+                case "1_2": case "2_5": case "3_2": 
+                    return {"color": "#555555", "fillColor": "#fff7c1ff", "fillOpacity": 0.6, "weight": 1};
+                case "1_3": case "2_1": case "5_5": case "5_6": 
+                    return {"color": "#555555", "fillColor": "#ffffccff", "fillOpacity": 0.6, "weight": 1};
+                case "2_3": 
+                    return {"color": "#555555", "fillColor": "#ffe5abff", "fillOpacity": 0.6, "weight": 1};
+                case "3_3": 
+                    return {"color": "#555555", "fillColor": "#ffd395ff", "fillOpacity": 0.6, "weight": 1};
+                case "3_4": 
+                    return {"color": "#555555", "fillColor": "#fe9f52ff", "fillOpacity": 0.6, "weight": 1};
+                case "3_5": case "4_5": 
+                    return {"color": "#555555", "fillColor": "#ffeeb6ff", "fillOpacity": 0.6, "weight": 1};
+                default:
+                    return {"color": "#555555", "fillColor": "#800026ff", "fillOpacity": 0.6, "weight": 1};
+            }
+        }
+
+        function geo_json_07976c7679ca331a7fda8acd5570c6d4_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_07976c7679ca331a7fda8acd5570c6d4 = L.geoJson(null, {
+                onEachFeature: geo_json_07976c7679ca331a7fda8acd5570c6d4_onEachFeature,
+            
+                style: geo_json_07976c7679ca331a7fda8acd5570c6d4_styler,
+            ...{
+}
+        });
+
+        function geo_json_07976c7679ca331a7fda8acd5570c6d4_add (data) {
+            geo_json_07976c7679ca331a7fda8acd5570c6d4
+                .addData(data);
+        }
+            geo_json_07976c7679ca331a7fda8acd5570c6d4_add({"features": [{"geometry": {"coordinates": [[[39.70285714285714, 54.60285714285714], [39.714285714285715, 54.60285714285714], [39.714285714285715, 54.61071428571429], [39.70285714285714, 54.61071428571429], [39.70285714285714, 54.60285714285714]]], "type": "Polygon"}, "properties": {"count": 2, "id": "1_2"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.714285714285715, 54.60285714285714], [39.72571428571428, 54.60285714285714], [39.72571428571428, 54.61071428571429], [39.714285714285715, 54.61071428571429], [39.714285714285715, 54.60285714285714]]], "type": "Polygon"}, "properties": {"count": 1, "id": "1_3"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.691428571428574, 54.61071428571429], [39.70285714285714, 54.61071428571429], [39.70285714285714, 54.61857142857143], [39.691428571428574, 54.61857142857143], [39.691428571428574, 54.61071428571429]]], "type": "Polygon"}, "properties": {"count": 1, "id": "2_1"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.714285714285715, 54.61071428571429], [39.72571428571428, 54.61071428571429], [39.72571428571428, 54.61857142857143], [39.714285714285715, 54.61857142857143], [39.714285714285715, 54.61071428571429]]], "type": "Polygon"}, "properties": {"count": 4, "id": "2_3"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.73714285714286, 54.61071428571429], [39.748571428571424, 54.61071428571429], [39.748571428571424, 54.61857142857143], [39.73714285714286, 54.61857142857143], [39.73714285714286, 54.61071428571429]]], "type": "Polygon"}, "properties": {"count": 2, "id": "2_5"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.70285714285714, 54.61857142857143], [39.714285714285715, 54.61857142857143], [39.714285714285715, 54.62642857142857], [39.70285714285714, 54.62642857142857], [39.70285714285714, 54.61857142857143]]], "type": "Polygon"}, "properties": {"count": 2, "id": "3_2"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.714285714285715, 54.61857142857143], [39.72571428571428, 54.61857142857143], [39.72571428571428, 54.62642857142857], [39.714285714285715, 54.62642857142857], [39.714285714285715, 54.61857142857143]]], "type": "Polygon"}, "properties": {"count": 6, "id": "3_3"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.72571428571428, 54.61857142857143], [39.73714285714286, 54.61857142857143], [39.73714285714286, 54.62642857142857], [39.72571428571428, 54.62642857142857], [39.72571428571428, 54.61857142857143]]], "type": "Polygon"}, "properties": {"count": 12, "id": "3_4"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.73714285714286, 54.61857142857143], [39.748571428571424, 54.61857142857143], [39.748571428571424, 54.62642857142857], [39.73714285714286, 54.62642857142857], [39.73714285714286, 54.61857142857143]]], "type": "Polygon"}, "properties": {"count": 3, "id": "3_5"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.72571428571428, 54.62642857142857], [39.73714285714286, 54.62642857142857], [39.73714285714286, 54.63428571428571], [39.72571428571428, 54.63428571428571], [39.72571428571428, 54.62642857142857]]], "type": "Polygon"}, "properties": {"count": 27, "id": "4_4"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.73714285714286, 54.62642857142857], [39.748571428571424, 54.62642857142857], [39.748571428571424, 54.63428571428571], [39.73714285714286, 54.63428571428571], [39.73714285714286, 54.62642857142857]]], "type": "Polygon"}, "properties": {"count": 3, "id": "4_5"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.73714285714286, 54.63428571428571], [39.748571428571424, 54.63428571428571], [39.748571428571424, 54.64214285714286], [39.73714285714286, 54.64214285714286], [39.73714285714286, 54.63428571428571]]], "type": "Polygon"}, "properties": {"count": 1, "id": "5_5"}, "type": "Feature"}, {"geometry": {"coordinates": [[[39.748571428571424, 54.63428571428571], [39.76, 54.63428571428571], [39.76, 54.64214285714286], [39.748571428571424, 54.64214285714286], [39.748571428571424, 54.63428571428571]]], "type": "Polygon"}, "properties": {"count": 1, "id": "5_6"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_07976c7679ca331a7fda8acd5570c6d4.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["count"];
+    let aliases = ["\u0427\u0438\u0441\u043b\u043e \u043e\u0431\u044a\u0435\u043a\u0442\u043e\u0432:"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i]}</th>
+            
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_07976c7679ca331a7fda8acd5570c6d4.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+    var color_map_7a79cf2d9bd12968262503a1e5dda7ce = {};
+
+    
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.color = d3.scale.threshold()
+              .domain([1.0, 1.0521042084168337, 1.1042084168336674, 1.156312625250501, 1.2084168336673347, 1.2605210420841684, 1.3126252505010019, 1.3647294589178356, 1.4168336673346693, 1.468937875751503, 1.5210420841683367, 1.5731462925851702, 1.625250501002004, 1.6773547094188377, 1.7294589178356712, 1.7815631262525051, 1.8336673346693386, 1.8857715430861723, 1.937875751503006, 1.9899799599198396, 2.0420841683366735, 2.094188376753507, 2.1462925851703405, 2.1983967935871744, 2.250501002004008, 2.3026052104208414, 2.3547094188376754, 2.4068136272545093, 2.4589178356713424, 2.5110220440881763, 2.5631262525050102, 2.6152304609218437, 2.6673346693386772, 2.719438877755511, 2.7715430861723447, 2.823647294589178, 2.875751503006012, 2.9278557114228456, 2.979959919839679, 3.032064128256513, 3.0841683366733466, 3.1362725450901805, 3.188376753507014, 3.2404809619238475, 3.2925851703406814, 3.344689378757515, 3.396793587174349, 3.4488977955911824, 3.501002004008016, 3.55310621242485, 3.6052104208416833, 3.6573146292585172, 3.7094188376753507, 3.7615230460921842, 3.813627254509018, 3.8657314629258517, 3.917835671342685, 3.969939879759519, 4.022044088176353, 4.074148296593187, 4.1262525050100205, 4.1783567134268536, 4.2304609218436875, 4.2825651302605205, 4.3346693386773545, 4.386773547094188, 4.438877755511022, 4.490981963927856, 4.543086172344689, 4.595190380761522, 4.647294589178356, 4.69939879759519, 4.751503006012024, 4.803607214428858, 4.855711422845691, 4.907815631262525, 4.959919839679358, 5.012024048096192, 5.064128256513026, 5.11623246492986, 5.168336673346693, 5.220440881763527, 5.272545090180361, 5.324649298597194, 5.376753507014028, 5.428857715430862, 5.480961923847695, 5.533066132264529, 5.585170340681363, 5.637274549098197, 5.68937875751503, 5.741482965931864, 5.793587174348698, 5.845691382765531, 5.897795591182365, 5.949899799599199, 6.002004008016032, 6.054108216432866, 6.1062124248497, 6.158316633266533, 6.210420841683367, 6.2625250501002006, 6.3146292585170345, 6.3667334669338675, 6.4188376753507015, 6.470941883767535, 6.5230460921843685, 6.575150300601202, 6.627254509018036, 6.679358717434869, 6.731462925851703, 6.783567134268537, 6.83567134268537, 6.887775551102204, 6.939879759519038, 6.991983967935872, 7.044088176352705, 7.096192384769539, 7.148296593186373, 7.200400801603206, 7.25250501002004, 7.304609218436874, 7.356713426853707, 7.408817635270541, 7.460921843687375, 7.513026052104208, 7.565130260521042, 7.617234468937876, 7.669338677354709, 7.721442885771543, 7.773547094188377, 7.825651302605211, 7.877755511022044, 7.929859719438878, 7.981963927855712, 8.034068136272545, 8.086172344689379, 8.138276553106213, 8.190380761523045, 8.24248496993988, 8.294589178356713, 8.346693386773547, 8.39879759519038, 8.450901803607215, 8.503006012024048, 8.55511022044088, 8.607214428857716, 8.659318637274549, 8.711422845691382, 8.763527054108216, 8.81563126252505, 8.867735470941884, 8.919839679358716, 8.971943887775552, 9.024048096192384, 9.076152304609218, 9.128256513026052, 9.180360721442886, 9.23246492985972, 9.284569138276552, 9.336673346693386, 9.38877755511022, 9.440881763527054, 9.492985971943888, 9.545090180360722, 9.597194388777556, 9.649298597194388, 9.701402805611222, 9.753507014028056, 9.80561122244489, 9.857715430861724, 9.909819639278558, 9.96192384769539, 10.014028056112224, 10.066132264529058, 10.118236472945892, 10.170340681362726, 10.22244488977956, 10.274549098196394, 10.326653306613226, 10.37875751503006, 10.430861723446894, 10.482965931863728, 10.535070140280562, 10.587174348697395, 10.639278557114228, 10.691382765531062, 10.743486973947896, 10.79559118236473, 10.847695390781563, 10.899799599198397, 10.951903807615231, 11.004008016032063, 11.056112224448897, 11.108216432865731, 11.160320641282565, 11.2124248496994, 11.264529058116233, 11.316633266533065, 11.3687374749499, 11.420841683366733, 11.472945891783567, 11.525050100200401, 11.577154308617235, 11.629258517034069, 11.681362725450901, 11.733466933867735, 11.785571142284569, 11.837675350701403, 11.889779559118237, 11.94188376753507, 11.993987975951903, 12.046092184368737, 12.098196392785571, 12.150300601202405, 12.202404809619239, 12.254509018036073, 12.306613226452907, 12.358717434869739, 12.410821643286573, 12.462925851703407, 12.51503006012024, 12.567134268537075, 12.619238476953909, 12.67134268537074, 12.723446893787575, 12.775551102204409, 12.827655310621243, 12.879759519038076, 12.93186372745491, 12.983967935871744, 13.036072144288577, 13.08817635270541, 13.140280561122244, 13.192384769539078, 13.244488977955912, 13.296593186372746, 13.348697394789578, 13.400801603206412, 13.452905811623246, 13.50501002004008, 13.557114228456914, 13.609218436873748, 13.661322645290582, 13.713426853707414, 13.765531062124248, 13.817635270541082, 13.869739478957916, 13.92184368737475, 13.973947895791584, 14.026052104208416, 14.07815631262525, 14.130260521042084, 14.182364729458918, 14.234468937875752, 14.286573146292586, 14.338677354709418, 14.390781563126252, 14.442885771543086, 14.49498997995992, 14.547094188376754, 14.599198396793588, 14.651302605210422, 14.703406813627254, 14.755511022044088, 14.807615230460922, 14.859719438877756, 14.91182364729459, 14.963927855711423, 15.016032064128256, 15.06813627254509, 15.120240480961924, 15.172344689378757, 15.224448897795591, 15.276553106212425, 15.32865731462926, 15.380761523046091, 15.432865731462925, 15.48496993987976, 15.537074148296593, 15.589178356713427, 15.641282565130261, 15.693386773547093, 15.745490981963927, 15.797595190380761, 15.849699398797595, 15.901803607214429, 15.953907815631263, 16.006012024048097, 16.05811623246493, 16.11022044088176, 16.162324649298597, 16.214428857715433, 16.266533066132265, 16.318637274549097, 16.370741482965933, 16.422845691382765, 16.474949899799597, 16.527054108216433, 16.57915831663327, 16.6312625250501, 16.683366733466933, 16.73547094188377, 16.7875751503006, 16.839679358717433, 16.89178356713427, 16.943887775551104, 16.995991983967937, 17.04809619238477, 17.100200400801604, 17.152304609218437, 17.204408817635272, 17.256513026052104, 17.308617234468937, 17.360721442885772, 17.412825651302605, 17.46492985971944, 17.517034068136272, 17.569138276553105, 17.62124248496994, 17.673346693386772, 17.725450901803608, 17.77755511022044, 17.829659318637276, 17.881763527054108, 17.93386773547094, 17.985971943887776, 18.03807615230461, 18.090180360721444, 18.142284569138276, 18.194388777555112, 18.246492985971944, 18.298597194388776, 18.350701402805612, 18.402805611222444, 18.45490981963928, 18.507014028056112, 18.559118236472944, 18.61122244488978, 18.663326653306612, 18.715430861723448, 18.76753507014028, 18.819639278557116, 18.871743486973948, 18.92384769539078, 18.975951903807616, 19.028056112224448, 19.080160320641284, 19.132264529058116, 19.18436873747495, 19.236472945891784, 19.288577154308616, 19.34068136272545, 19.392785571142284, 19.44488977955912, 19.49699398797595, 19.549098196392787, 19.60120240480962, 19.65330661322645, 19.705410821643287, 19.75751503006012, 19.809619238476955, 19.861723446893787, 19.91382765531062, 19.965931863727455, 20.018036072144287, 20.070140280561123, 20.122244488977955, 20.17434869739479, 20.226452905811623, 20.278557114228455, 20.33066132264529, 20.382765531062123, 20.43486973947896, 20.48697394789579, 20.539078156312627, 20.59118236472946, 20.64328657314629, 20.695390781563127, 20.74749498997996, 20.799599198396795, 20.851703406813627, 20.903807615230463, 20.955911823647295, 21.008016032064127, 21.060120240480963, 21.112224448897795, 21.16432865731463, 21.216432865731463, 21.268537074148295, 21.32064128256513, 21.372745490981963, 21.4248496993988, 21.47695390781563, 21.529058116232466, 21.5811623246493, 21.63326653306613, 21.685370741482966, 21.7374749498998, 21.789579158316634, 21.841683366733466, 21.893787575150302, 21.945891783567134, 21.997995991983966, 22.050100200400802, 22.102204408817634, 22.15430861723447, 22.206412825651302, 22.258517034068138, 22.31062124248497, 22.362725450901802, 22.414829659318638, 22.46693386773547, 22.519038076152306, 22.571142284569138, 22.62324649298597, 22.675350701402806, 22.727454909819638, 22.779559118236474, 22.831663326653306, 22.88376753507014, 22.935871743486974, 22.987975951903806, 23.04008016032064, 23.092184368737474, 23.14428857715431, 23.196392785571142, 23.248496993987978, 23.30060120240481, 23.352705410821642, 23.404809619238478, 23.45691382765531, 23.509018036072145, 23.561122244488978, 23.613226452905813, 23.665330661322646, 23.717434869739478, 23.769539078156313, 23.821643286573146, 23.87374749498998, 23.925851703406813, 23.977955911823646, 24.03006012024048, 24.082164328657313, 24.13426853707415, 24.18637274549098, 24.238476953907817, 24.29058116232465, 24.34268537074148, 24.394789579158317, 24.44689378757515, 24.498997995991985, 24.551102204408817, 24.603206412825653, 24.655310621242485, 24.707414829659317, 24.759519038076153, 24.811623246492985, 24.86372745490982, 24.915831663326653, 24.96793587174349, 25.02004008016032, 25.072144288577153, 25.12424849699399, 25.17635270541082, 25.228456913827657, 25.28056112224449, 25.33266533066132, 25.384769539078157, 25.43687374749499, 25.488977955911825, 25.541082164328657, 25.593186372745492, 25.645290581162325, 25.697394789579157, 25.749498997995993, 25.801603206412825, 25.85370741482966, 25.905811623246493, 25.95791583166333, 26.01002004008016, 26.062124248496993, 26.11422845691383, 26.16633266533066, 26.218436873747496, 26.27054108216433, 26.322645290581164, 26.374749498997996, 26.42685370741483, 26.478957915831664, 26.531062124248496, 26.583166332665332, 26.635270541082164, 26.687374749498996, 26.739478957915832, 26.791583166332664, 26.8436873747495, 26.895791583166332, 26.947895791583168, 27.0])
+              .range(['#ffffccff', '#ffffccff', '#ffffcbff', '#fffecbff', '#fffecaff', '#fffdc9ff', '#fffdc9ff', '#fffcc8ff', '#fffcc8ff', '#fffbc7ff', '#fffbc7ff', '#fffac6ff', '#fffac5ff', '#fffac5ff', '#fff9c4ff', '#fff9c4ff', '#fff8c3ff', '#fff8c2ff', '#fff7c2ff', '#fff7c1ff', '#fff6c1ff', '#fff6c0ff', '#fff5c0ff', '#fff5bfff', '#fff4beff', '#fff4beff', '#fff4bdff', '#fff3bdff', '#fff3bcff', '#fff2bbff', '#fff2bbff', '#fff1baff', '#fff1baff', '#fff0b9ff', '#fff0b9ff', '#ffefb8ff', '#ffefb7ff', '#ffefb7ff', '#ffeeb6ff', '#ffeeb6ff', '#ffedb5ff', '#ffedb5ff', '#ffecb4ff', '#ffecb3ff', '#ffebb3ff', '#ffebb2ff', '#ffeab2ff', '#ffeab1ff', '#ffe9b0ff', '#ffe9b0ff', '#ffe9afff', '#ffe8afff', '#ffe8aeff', '#ffe7aeff', '#ffe7adff', '#ffe6acff', '#ffe6acff', '#ffe5abff', '#ffe5abff', '#ffe4aaff', '#ffe4aaff', '#ffe4a9ff', '#ffe3a8ff', '#ffe3a8ff', '#ffe2a7ff', '#ffe2a7ff', '#ffe1a6ff', '#ffe1a5ff', '#ffe0a5ff', '#ffe0a4ff', '#ffdfa4ff', '#ffdfa3ff', '#ffdea3ff', '#ffdea2ff', '#ffdea1ff', '#ffdda1ff', '#ffdda0ff', '#ffdca0ff', '#ffdc9fff', '#ffdb9fff', '#ffdb9eff', '#ffda9dff', '#ffda9dff', '#ffd99cff', '#ffd99cff', '#ffd99bff', '#ffd89aff', '#ffd89aff', '#ffd799ff', '#ffd799ff', '#ffd698ff', '#ffd698ff', '#ffd597ff', '#ffd596ff', '#ffd496ff', '#ffd495ff', '#ffd395ff', '#ffd394ff', '#ffd394ff', '#ffd293ff', '#ffd292ff', '#ffd192ff', '#ffd191ff', '#ffd091ff', '#ffd090ff', '#ffcf8fff', '#ffcf8fff', '#ffce8eff', '#ffce8eff', '#ffce8dff', '#ffcd8dff', '#ffcd8cff', '#ffcc8bff', '#ffcc8bff', '#ffcb8aff', '#ffcb8aff', '#ffca89ff', '#ffca89ff', '#ffc988ff', '#ffc987ff', '#ffc887ff', '#ffc886ff', '#ffc886ff', '#ffc785ff', '#ffc784ff', '#fec684ff', '#fec683ff', '#fec583ff', '#fec582ff', '#fec482ff', '#fec481ff', '#fec380ff', '#fec380ff', '#fec27fff', '#fec27fff', '#fec27eff', '#fec17dff', '#fec17dff', '#fec07cff', '#fec07cff', '#febf7bff', '#febf7bff', '#febe7aff', '#febe79ff', '#febd79ff', '#febd78ff', '#febd78ff', '#febc77ff', '#febc77ff', '#febb76ff', '#febb75ff', '#feba75ff', '#feba74ff', '#feb974ff', '#feb973ff', '#feb872ff', '#feb872ff', '#feb771ff', '#feb771ff', '#feb770ff', '#feb670ff', '#feb66fff', '#feb56eff', '#feb56eff', '#feb46dff', '#feb46dff', '#feb36cff', '#feb36cff', '#feb26bff', '#feb26aff', '#feb26aff', '#feb169ff', '#feb169ff', '#feb068ff', '#feb067ff', '#feaf67ff', '#feaf66ff', '#feae66ff', '#feae65ff', '#fead65ff', '#fead64ff', '#feac63ff', '#feac63ff', '#feac62ff', '#feab62ff', '#feab61ff', '#feaa61ff', '#feaa60ff', '#fea95fff', '#fea95fff', '#fea85eff', '#fea85eff', '#fea75dff', '#fea75cff', '#fea75cff', '#fea65bff', '#fea65bff', '#fea55aff', '#fea55aff', '#fea459ff', '#fea458ff', '#fea358ff', '#fea357ff', '#fea257ff', '#fea256ff', '#fea156ff', '#fea155ff', '#fea154ff', '#fea054ff', '#fea053ff', '#fe9f53ff', '#fe9f52ff', '#fe9e51ff', '#fe9e51ff', '#fe9d50ff', '#fe9d50ff', '#fe9c4fff', '#fe9c4fff', '#fe9c4eff', '#fe9b4dff', '#fe9b4dff', '#fe9a4cff', '#fe9a4cff', '#fe994bff', '#fe994bff', '#fe984aff', '#fe9849ff', '#fe9749ff', '#fe9748ff', '#fe9648ff', '#fe9647ff', '#fe9646ff', '#fe9546ff', '#fe9545ff', '#fe9445ff', '#fe9444ff', '#fe9344ff', '#fe9343ff', '#fe9242ff', '#fe9242ff', '#fe9141ff', '#fe9141ff', '#fe9040ff', '#fe9040ff', '#fe903fff', '#fe8f3eff', '#fe8f3eff', '#fe8e3dff', '#fe8e3dff', '#fd8d3cff', '#fd8d3cff', '#fd8c3cff', '#fc8c3cff', '#fc8b3bff', '#fb8a3bff', '#fb8a3bff', '#fa893bff', '#fa893bff', '#f9883bff', '#f9883bff', '#f8873bff', '#f8873bff', '#f7863bff', '#f7853bff', '#f6853aff', '#f6843aff', '#f5843aff', '#f5833aff', '#f4833aff', '#f4823aff', '#f3813aff', '#f3813aff', '#f2803aff', '#f2803aff', '#f17f3aff', '#f17f39ff', '#f07e39ff', '#f07d39ff', '#ef7d39ff', '#ef7c39ff', '#ee7c39ff', '#ee7b39ff', '#ed7b39ff', '#ed7a39ff', '#ec7939ff', '#ec7939ff', '#eb7839ff', '#eb7838ff', '#ea7738ff', '#ea7738ff', '#e97638ff', '#e97638ff', '#e87538ff', '#e87438ff', '#e77438ff', '#e77338ff', '#e67338ff', '#e67238ff', '#e57237ff', '#e57137ff', '#e47037ff', '#e47037ff', '#e36f37ff', '#e36f37ff', '#e26e37ff', '#e26e37ff', '#e16d37ff', '#e16c37ff', '#e06c37ff', '#e06b36ff', '#df6b36ff', '#df6a36ff', '#de6a36ff', '#de6936ff', '#dd6836ff', '#dd6836ff', '#dc6736ff', '#dc6736ff', '#db6636ff', '#db6636ff', '#da6535ff', '#da6435ff', '#d96435ff', '#d96335ff', '#d86335ff', '#d86235ff', '#d76235ff', '#d76135ff', '#d66135ff', '#d66035ff', '#d55f35ff', '#d55f35ff', '#d45e34ff', '#d35e34ff', '#d35d34ff', '#d25d34ff', '#d25c34ff', '#d15b34ff', '#d15b34ff', '#d05a34ff', '#d05a34ff', '#cf5934ff', '#cf5934ff', '#ce5833ff', '#ce5733ff', '#cd5733ff', '#cd5633ff', '#cc5633ff', '#cc5533ff', '#cb5533ff', '#cb5433ff', '#ca5333ff', '#ca5333ff', '#c95233ff', '#c95232ff', '#c85132ff', '#c85132ff', '#c75032ff', '#c74f32ff', '#c64f32ff', '#c64e32ff', '#c54e32ff', '#c54d32ff', '#c44d32ff', '#c44c32ff', '#c34c32ff', '#c34b31ff', '#c24a31ff', '#c24a31ff', '#c14931ff', '#c14931ff', '#c04831ff', '#c04831ff', '#bf4731ff', '#bf4631ff', '#be4631ff', '#be4531ff', '#bd4530ff', '#bd4430ff', '#bc4430ff', '#bc4330ff', '#bb4230ff', '#bb4230ff', '#ba4130ff', '#ba4130ff', '#b94030ff', '#b94030ff', '#b83f30ff', '#b83e2fff', '#b73e2fff', '#b73d2fff', '#b63d2fff', '#b63c2fff', '#b53c2fff', '#b53b2fff', '#b43b2fff', '#b43a2fff', '#b3392fff', '#b3392fff', '#b2382fff', '#b2382eff', '#b1372eff', '#b1372eff', '#b0362eff', '#b0352eff', '#af352eff', '#af342eff', '#ae342eff', '#ae332eff', '#ad332eff', '#ad322eff', '#ac312dff', '#ac312dff', '#ab302dff', '#ab302dff', '#aa2f2dff', '#aa2f2dff', '#a92e2dff', '#a92d2dff', '#a82d2dff', '#a82c2dff', '#a72c2dff', '#a72b2cff', '#a62b2cff', '#a62a2cff', '#a5292cff', '#a5292cff', '#a4282cff', '#a4282cff', '#a3272cff', '#a3272cff', '#a2262cff', '#a2262cff', '#a1252bff', '#a1242bff', '#a0242bff', '#a0232bff', '#9f232bff', '#9f222bff', '#9e222bff', '#9e212bff', '#9d202bff', '#9d202bff', '#9c1f2bff', '#9c1f2bff', '#9b1e2aff', '#9b1e2aff', '#9a1d2aff', '#9a1c2aff', '#991c2aff', '#991b2aff', '#981b2aff', '#981a2aff', '#971a2aff', '#97192aff', '#96182aff', '#961829ff', '#951729ff', '#951729ff', '#941629ff', '#941629ff', '#931529ff', '#931429ff', '#921429ff', '#921329ff', '#911329ff', '#911229ff', '#901228ff', '#901128ff', '#8f1128ff', '#8f1028ff', '#8e0f28ff', '#8e0f28ff', '#8d0e28ff', '#8d0e28ff', '#8c0d28ff', '#8c0d28ff', '#8b0c28ff', '#8b0b28ff', '#8a0b27ff', '#8a0a27ff', '#890a27ff', '#890927ff', '#880927ff', '#880827ff', '#870727ff', '#870727ff', '#860627ff', '#860627ff', '#850527ff', '#850526ff', '#840426ff', '#840326ff', '#830326ff', '#830226ff', '#820226ff', '#820126ff', '#810126ff', '#810026ff', '#800026ff']);
+    
+
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.x = d3.scale.linear()
+              .domain([1.0, 27.0])
+              .range([0, 450 - 50]);
+
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.legend = L.control({position: 'topright'});
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.legend.onAdd = function (map) {var div = L.DomUtil.create('div', 'legend'); return div};
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.legend.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.xAxis = d3.svg.axis()
+        .scale(color_map_7a79cf2d9bd12968262503a1e5dda7ce.x)
+        .orient("top")
+        .tickSize(1)
+        .tickValues([1.0, 14.0, 27.0]);
+
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.svg = d3.select(".legend.leaflet-control").append("svg")
+        .attr("id", 'legend')
+        .attr("width", 450)
+        .attr("height", 40);
+
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.g = color_map_7a79cf2d9bd12968262503a1e5dda7ce.svg.append("g")
+        .attr("class", "key")
+        .attr("fill", "black")
+        .attr("transform", "translate(25,16)");
+
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.g.selectAll("rect")
+        .data(color_map_7a79cf2d9bd12968262503a1e5dda7ce.color.range().map(function(d, i) {
+          return {
+            x0: i ? color_map_7a79cf2d9bd12968262503a1e5dda7ce.x(color_map_7a79cf2d9bd12968262503a1e5dda7ce.color.domain()[i - 1]) : color_map_7a79cf2d9bd12968262503a1e5dda7ce.x.range()[0],
+            x1: i < color_map_7a79cf2d9bd12968262503a1e5dda7ce.color.domain().length ? color_map_7a79cf2d9bd12968262503a1e5dda7ce.x(color_map_7a79cf2d9bd12968262503a1e5dda7ce.color.domain()[i]) : color_map_7a79cf2d9bd12968262503a1e5dda7ce.x.range()[1],
+            z: d
+          };
+        }))
+      .enter().append("rect")
+        .attr("height", 40 - 30)
+        .attr("x", function(d) { return d.x0; })
+        .attr("width", function(d) { return d.x1 - d.x0; })
+        .style("fill", function(d) { return d.z; });
+
+    color_map_7a79cf2d9bd12968262503a1e5dda7ce.g.call(color_map_7a79cf2d9bd12968262503a1e5dda7ce.xAxis).append("text")
+        .attr("class", "caption")
+        .attr("y", 21)
+        .attr("fill", "black")
+        .text("\u041f\u043b\u043e\u0442\u043d\u043e\u0441\u0442\u044c \u0442\u0443\u0440\u0438\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u043e\u0431\u044a\u0435\u043a\u0442\u043e\u0432");
+    
+            var feature_group_d02e6f553baa50c55eea16f01ba8ea4c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_50d36785ce3ac654ca9d0425926c0174 = L.circle(
+                [54.6275, 39.734],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#66bb6a", "fillOpacity": 0.35, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 220, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d02e6f553baa50c55eea16f01ba8ea4c);
+        
+    
+        var popup_3f9b3712962b7d944e7df067ce024417 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_8c3b9212f647c055a9e73905b09d31e7 = $(`<div id="html_8c3b9212f647c055a9e73905b09d31e7" style="width: 100.0%; height: 100.0%;"><b>Соборный парк</b><br>Парк у стен кремля, любимое место прогулок горожан</div>`)[0];
+                popup_3f9b3712962b7d944e7df067ce024417.setContent(html_8c3b9212f647c055a9e73905b09d31e7);
+            
+        
+
+        circle_50d36785ce3ac654ca9d0425926c0174.bindPopup(popup_3f9b3712962b7d944e7df067ce024417)
+        ;
+
+        
+    
+    
+            circle_50d36785ce3ac654ca9d0425926c0174.bindTooltip(
+                `<div>
+                     Соборный парк
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_38697f607102c801b58756268a3009e4 = L.circle(
+                [54.6266, 39.732],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#66bb6a", "fillOpacity": 0.35, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 150, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d02e6f553baa50c55eea16f01ba8ea4c);
+        
+    
+        var popup_bee37f2ed098b56d41fd3c52ea046afe = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_881ecc74ec881511abe116f8748e5e40 = $(`<div id="html_881ecc74ec881511abe116f8748e5e40" style="width: 100.0%; height: 100.0%;"><b>Нижний городской сад</b><br>Сад рядом с пешеходной улицей Почтовой</div>`)[0];
+                popup_bee37f2ed098b56d41fd3c52ea046afe.setContent(html_881ecc74ec881511abe116f8748e5e40);
+            
+        
+
+        circle_38697f607102c801b58756268a3009e4.bindPopup(popup_bee37f2ed098b56d41fd3c52ea046afe)
+        ;
+
+        
+    
+    
+            circle_38697f607102c801b58756268a3009e4.bindTooltip(
+                `<div>
+                     Нижний городской сад
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_5d868f2ff096c0ba0447fb429737378d = L.circle(
+                [54.623, 39.728],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#66bb6a", "fillOpacity": 0.35, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 300, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d02e6f553baa50c55eea16f01ba8ea4c);
+        
+    
+        var popup_0d7d7547e68bb35f4c9fbd48ffbaf350 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_1edb30b820587d3c9200c06468892d0b = $(`<div id="html_1edb30b820587d3c9200c06468892d0b" style="width: 100.0%; height: 100.0%;"><b>Лыбедский бульвар</b><br>Бульвар вдоль реки Лыбедь с фонтанами и скульптурами</div>`)[0];
+                popup_0d7d7547e68bb35f4c9fbd48ffbaf350.setContent(html_1edb30b820587d3c9200c06468892d0b);
+            
+        
+
+        circle_5d868f2ff096c0ba0447fb429737378d.bindPopup(popup_0d7d7547e68bb35f4c9fbd48ffbaf350)
+        ;
+
+        
+    
+    
+            circle_5d868f2ff096c0ba0447fb429737378d.bindTooltip(
+                `<div>
+                     Лыбедский бульвар
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_4fb2ef7af144333d6903c9c32cd6db26 = L.circle(
+                [54.611, 39.735],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#66bb6a", "fillOpacity": 0.35, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 400, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d02e6f553baa50c55eea16f01ba8ea4c);
+        
+    
+        var popup_6b6860ad80e45ee02fd913e560bf5a0c = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_cb85f1abd9773ad762faaecacd10a547 = $(`<div id="html_cb85f1abd9773ad762faaecacd10a547" style="width: 100.0%; height: 100.0%;"><b>ЦПКиО им. Ю.А. Гагарина</b><br>Центральный парк культуры и отдыха</div>`)[0];
+                popup_6b6860ad80e45ee02fd913e560bf5a0c.setContent(html_cb85f1abd9773ad762faaecacd10a547);
+            
+        
+
+        circle_4fb2ef7af144333d6903c9c32cd6db26.bindPopup(popup_6b6860ad80e45ee02fd913e560bf5a0c)
+        ;
+
+        
+    
+    
+            circle_4fb2ef7af144333d6903c9c32cd6db26.bindTooltip(
+                `<div>
+                     ЦПКиО им. Ю.А. Гагарина
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_619cc4a99ce39ee18853a0abfe591ca3 = L.circle(
+                [54.615, 39.755],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#66bb6a", "fillOpacity": 0.35, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 600, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d02e6f553baa50c55eea16f01ba8ea4c);
+        
+    
+        var popup_1cfa2a722c70ca82a597f8eb7bd1e342 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_3264ad8b77cfe358ca965453442a39f2 = $(`<div id="html_3264ad8b77cfe358ca965453442a39f2" style="width: 100.0%; height: 100.0%;"><b>Городская роща (лесопарк)</b><br>Лесопарковая зона в Железнодорожном районе</div>`)[0];
+                popup_1cfa2a722c70ca82a597f8eb7bd1e342.setContent(html_3264ad8b77cfe358ca965453442a39f2);
+            
+        
+
+        circle_619cc4a99ce39ee18853a0abfe591ca3.bindPopup(popup_1cfa2a722c70ca82a597f8eb7bd1e342)
+        ;
+
+        
+    
+    
+            circle_619cc4a99ce39ee18853a0abfe591ca3.bindTooltip(
+                `<div>
+                     Городская роща (лесопарк)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_cc1894ff135910a901fc7a452e557a03 = L.circle(
+                [54.598, 39.695],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#66bb6a", "fillOpacity": 0.35, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 500, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d02e6f553baa50c55eea16f01ba8ea4c);
+        
+    
+        var popup_8aad3b0aa30cce2991a43c6947fef9f7 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_d00bba3e453450f394c337c787acafb2 = $(`<div id="html_d00bba3e453450f394c337c787acafb2" style="width: 100.0%; height: 100.0%;"><b>Ореховое озеро</b><br>Популярное место летнего отдыха на воде</div>`)[0];
+                popup_8aad3b0aa30cce2991a43c6947fef9f7.setContent(html_d00bba3e453450f394c337c787acafb2);
+            
+        
+
+        circle_cc1894ff135910a901fc7a452e557a03.bindPopup(popup_8aad3b0aa30cce2991a43c6947fef9f7)
+        ;
+
+        
+    
+    
+            circle_cc1894ff135910a901fc7a452e557a03.bindTooltip(
+                `<div>
+                     Ореховое озеро
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_d02e6f553baa50c55eea16f01ba8ea4c.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+            var feature_group_c8885f86a3fa04f4c9e6034377a33545 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            ant_path_bc83192ec10da1bf7dc832da6e0c6dfe = L.polyline.antPath(
+              [[54.628, 39.73], [54.627, 39.7315], [54.6268, 39.7318], [54.6275, 39.734], [54.6295, 39.7355], [54.6299, 39.736], [54.6297, 39.7357], [54.6288, 39.7368], [54.6301, 39.7363], [54.633, 39.7375], [54.6335, 39.738], [54.6332, 39.7378], [54.632, 39.737]],
+              {
+  "stroke": true,
+  "color": "#d81b60",
+  "weight": 4,
+  "opacity": 0.5,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#d81b60",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 800,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            var circle_marker_2cf0033901d8dfce386457511c9c7a40 = L.circleMarker(
+                [54.628, 39.73],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_2cf0033901d8dfce386457511c9c7a40.bindTooltip(
+                `<div>
+                     1. Памятник Евпатию Коловрату
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5daf6300c846082499c6504eca60e8f = L.circleMarker(
+                [54.627, 39.7315],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_e5daf6300c846082499c6504eca60e8f.bindTooltip(
+                `<div>
+                     2. Улица Почтовая
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1046c149ad4643c254a2d19614ae9f2b = L.circleMarker(
+                [54.6268, 39.7318],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_1046c149ad4643c254a2d19614ae9f2b.bindTooltip(
+                `<div>
+                     3. Скульптура «Грибы с глазами»
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5970cfa5511f37672de44eefcc6dff44 = L.circleMarker(
+                [54.6275, 39.734],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_5970cfa5511f37672de44eefcc6dff44.bindTooltip(
+                `<div>
+                     4. Соборный парк
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_58c196650f9d459a7c45443ac36f1bb3 = L.circleMarker(
+                [54.6295, 39.7355],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_58c196650f9d459a7c45443ac36f1bb3.bindTooltip(
+                `<div>
+                     5. Рязанский кремль
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_464f5cc360b119597eef4881da4d99d1 = L.circleMarker(
+                [54.6299, 39.736],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_464f5cc360b119597eef4881da4d99d1.bindTooltip(
+                `<div>
+                     6. Успенский собор
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ffc317b260bf0e178fe3a000ee93dce1 = L.circleMarker(
+                [54.6297, 39.7357],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_ffc317b260bf0e178fe3a000ee93dce1.bindTooltip(
+                `<div>
+                     7. Соборная колокольня
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a1a9e2847c6ab0d91ce9195c0ba21c01 = L.circleMarker(
+                [54.6288, 39.7368],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_a1a9e2847c6ab0d91ce9195c0ba21c01.bindTooltip(
+                `<div>
+                     8. Памятник Олегу Рязанскому
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_73fa2e36fdadc0c014c00732bf903472 = L.circleMarker(
+                [54.6301, 39.7363],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_73fa2e36fdadc0c014c00732bf903472.bindTooltip(
+                `<div>
+                     9. Дмитровские (Глебовские) ворота
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3fb4d08cf78ccafc4833d6b6282754a3 = L.circleMarker(
+                [54.633, 39.7375],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_3fb4d08cf78ccafc4833d6b6282754a3.bindTooltip(
+                `<div>
+                     10. Набережная реки Трубеж
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_38bb09e82149d1b50dddbd22a35aa1cf = L.circleMarker(
+                [54.6335, 39.738],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_38bb09e82149d1b50dddbd22a35aa1cf.bindTooltip(
+                `<div>
+                     11. Памятник Сергею Есенину
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2ffa67b3d297564ecb5a22e18862e718 = L.circleMarker(
+                [54.6332, 39.7378],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_2ffa67b3d297564ecb5a22e18862e718.bindTooltip(
+                `<div>
+                     12. Церковь Спаса-на-Яру
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2d77cffbf92fa667f496f9834f612166 = L.circleMarker(
+                [54.632, 39.737],
+                {"bubblingMouseEvents": true, "color": "#d81b60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "white", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_c8885f86a3fa04f4c9e6034377a33545);
+        
+    
+            circle_marker_2d77cffbf92fa667f496f9834f612166.bindTooltip(
+                `<div>
+                     13. Глебов мост
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_c8885f86a3fa04f4c9e6034377a33545.addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+            L.control.fullscreen(
+                {
+  "position": "topleft",
+  "title": "Full Screen",
+  "titleCancel": "Exit Full Screen",
+  "forceSeparateButton": false,
+}
+            ).addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+        
+    
+            var tile_layer_5d2086424878ed4537aa3d57262a8271 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detect_retina": false, "max_native_zoom": 19, "max_zoom": 19, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+            var mini_map_559074a240315779d6ad88ef0a944aec = new L.Control.MiniMap(
+                tile_layer_5d2086424878ed4537aa3d57262a8271,
+                {
+  "position": "bottomright",
+  "width": 150,
+  "height": 150,
+  "collapsedWidth": 25,
+  "collapsedHeight": 25,
+  "zoomLevelOffset": -5,
+  "centerFixed": false,
+  "zoomAnimation": false,
+  "toggleDisplay": true,
+  "autoToggleDisplay": false,
+  "minimized": false,
+}
+            );
+            map_dbde23dcd7ebcb6465db0748cfcb6126.addControl(mini_map_559074a240315779d6ad88ef0a944aec);
+        
+    
+            var mouse_position_ee61e374bed74e30e9783918f77e8a31 = new L.Control.MousePosition(
+                {
+  "position": "bottomright",
+  "separator": " : ",
+  "emptyString": "Unavailable",
+  "lngFirst": false,
+  "numDigits": 5,
+  "prefix": "",
+}
+            );
+            mouse_position_ee61e374bed74e30e9783918f77e8a31.options["latFormatter"] =
+                undefined;
+            mouse_position_ee61e374bed74e30e9783918f77e8a31.options["lngFormatter"] =
+                undefined;
+            map_dbde23dcd7ebcb6465db0748cfcb6126.addControl(mouse_position_ee61e374bed74e30e9783918f77e8a31);
+        
+    
+            var layer_control_3b619a03d2ebdcc4586b0eca9d4e1620_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_fbcb90754f8a873f024d3d741bac64d3,
+                },
+                overlays :  {
+                    "\u0414\u043e\u0441\u0442\u043e\u043f\u0440\u0438\u043c\u0435\u0447\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438 \u0438 \u043f\u0430\u043c\u044f\u0442\u043d\u0438\u043a\u0438" : marker_cluster_011cc0885ae7745fe95a99fcb95bd32b,
+                    "\u041c\u0443\u0437\u0435\u0438" : feature_group_1f60b3a656c96d6965fce0edbd331572,
+                    "\u0413\u043e\u0441\u0442\u0438\u043d\u0438\u0446\u044b" : marker_cluster_36782b085112c789a891bbfdefabec96,
+                    "\u041a\u0430\u0444\u0435 \u0438 \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u044b (\u0442\u0435\u043f\u043b\u043e\u0432\u0430\u044f \u043a\u0430\u0440\u0442\u0430)" : feature_group_7e78abd62b4fe18b66661dbf1acc013e,
+                    "\u041a\u0430\u0440\u0442\u043e\u0433\u0440\u0430\u043c\u043c\u0430 \u043f\u043b\u043e\u0442\u043d\u043e\u0441\u0442\u0438 \u0442\u043e\u0447\u0435\u043a \u0438\u043d\u0442\u0435\u0440\u0435\u0441\u0430" : geo_json_07976c7679ca331a7fda8acd5570c6d4,
+                    "\u041f\u0430\u0440\u043a\u0438 \u0438 \u0437\u0435\u043b\u0451\u043d\u044b\u0435 \u0437\u043e\u043d\u044b" : feature_group_d02e6f553baa50c55eea16f01ba8ea4c,
+                    "\u042d\u043a\u0441\u043a\u0443\u0440\u0441\u0438\u043e\u043d\u043d\u044b\u0439 \u043c\u0430\u0440\u0448\u0440\u0443\u0442 \u043f\u043e \u0446\u0435\u043d\u0442\u0440\u0443" : feature_group_c8885f86a3fa04f4c9e6034377a33545,
+                },
+            };
+            let layer_control_3b619a03d2ebdcc4586b0eca9d4e1620 = L.control.layers(
+                layer_control_3b619a03d2ebdcc4586b0eca9d4e1620_layers.base_layers,
+                layer_control_3b619a03d2ebdcc4586b0eca9d4e1620_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_dbde23dcd7ebcb6465db0748cfcb6126);
+
+        
+</script>
+</html>
